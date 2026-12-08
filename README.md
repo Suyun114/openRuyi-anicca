@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1796723145?label=Updated)
+![Relative date](https://img.shields.io/date/1796766316?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -15,6 +15,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |acl|2.3.2|2.4.0||
 |adwaita-icon-theme|50.0|51.0||
 |aide|0.19.3|0.19.5||
+|alsa-lib|1.2.15.3|1.2.16.1||
 |appstream|1.2.1|1.2.3||
 |appstream-glib|0.8.3|0.8.4||
 |arrow|24.0.0|60.2.0||
@@ -63,7 +64,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cloud-init|25.3|26.2||
 |cloud-utils|0.33|0.34||
 |cmake|4.4.5|4.5.1||
-|cmocka|2.0.2|2.0.4||
+|cmocka|2.0.2|2.0.5||
 |cockpit|364|374||
 |config|20250710<br>+git|5.6.1|Compound version number '20250710+git'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (20250710+git -> 5.6.1)|
 |conmon|2.1.13|2.2.1||
@@ -79,6 +80,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |crun|1.28|1.31||
 |cryptsetup|2.8.6|2.8.9||
 |cunit|2.1.3|2.1-3||
+|cups|2.4.20|2.4.21||
 |curl-impersonate-chrome|0.7.0|2.4.2||
 |date|3.0.4|3.6.0||
 |dav1d|1.5.3|1.5.5||
@@ -92,7 +94,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ding-libs|0.6.2|0.7.0||
 |distribution-gpg-keys|1.115|1.125-1||
 |djvulibre|3.5.29|3.5.30||
-|dkms|3.2.2|3.4.5||
+|dkms|3.2.2|3.5.1||
 |dlpack|1.3|1.4||
 |dmidecode|3.6|3.7||
 |dnf5|5.4.2.0|5.4.9.0||
@@ -158,6 +160,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |glslang|1.4.357.0|16.7.0||
 |glusterfs|11.1|11.2||
 |gnutls|3.8.13|3.8.14||
+|go|1.27.4|1.27.5||
 |go-cel-expr|0.25.3|0.26.0||
 |go-github-agnivade-levenshtein|1.2.1|1.2.2||
 |go-github-ajstarks-svgo|2012.01.27|go.weekly.2012-01-27||
@@ -169,7 +172,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-apache-thrift|0.24.0|0.25.0||
 |go-github-apparentlymart-go-textseg|16.0.0|17.0.1||
 |go-github-asaskevich-govalidator|11.0.1|12.0.0||
-|go-github-aws-smithy-go|1.28.2|1.28.13||
+|go-github-aws-smithy-go|1.28.2|1.29.0||
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.1.1||
 |go-github-buger-jsonparser|1.2.0|1.6.1||
@@ -340,7 +343,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kea|3.1.4|3.3.4||
 |keepalived|2.2.8|2.4.3||
 |keybinder|0.3.2|0.3.1|Possible downgrade from the current version (0.3.2 -> 0.3.1)|
-|kiwi|10.2.42|11.1.30||
+|kiwi|10.2.42|11.1.31||
 |kmod|34.2|34.4||
 |kpmcore|26.08.1|26.11.90||
 |krb5|1.22.3|1.22.3-final|Possible downgrade from the current version (1.22.3 -> 1.22.3-final)|
@@ -355,6 +358,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libXft|2.3.8|2.3.9||
 |libXi|1.8.3|1.8.4||
 |libXmu|1.2.1|1.3.1||
+|libXrandr|1.5.4|1.5.5||
 |libXrender|0.9.12|0.9.13||
 |libXtst|1.2.5|1.2.6||
 |libXxf86vm|1.1.6|1.1.7||
@@ -367,7 +371,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libburn|1.5.6|1.5.8||
 |libcap-ng|0.8.5|1.0||
 |libcbor|0.14.0|0.15.1||
-|libcdio|2.3.0|2.4.0||
 |libcdio-paranoia|10.2<br>+2.0.2|2.0.2|Compound version number '10.2+2.0.2'<br>Possible downgrade from the current version (10.2+2.0.2 -> 2.0.2)|
 |libcerror|20260703|20261202||
 |libclc|21.1.7|23.1.7||
@@ -450,6 +453,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libunibreak|6.1|8.0||
 |libunistring|1.4.2|1.5||
 |libusb|1.0.29|1.0.30||
+|libutempter|1.2.3|1.2.3-alt1|Possible downgrade from the current version (1.2.3 -> 1.2.3-alt1)|
 |libva|2.23.0|2.24.1||
 |libvirt|12.9.0|12.10.0||
 |libvpx|1.15.2|1.17.0||
@@ -461,7 +465,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.6|7.3|Possible downgrade from the current version (7.3.6 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |lldpad|1.1.0|1.1.1||
-|lm_sensors|3.6.0|3-6-2||
+|llhttp|9.4.1|9.5.0||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.0.1||
 |log4cxx|1.6.1|1.8.0||
@@ -472,7 +476,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lttng-ust|2.14.0|2.16.0||
 |lua|5.4.8|5.5.1||
 |lua-lunitx|0.8.1|0.8.2||
-|luajit|2.1<br>+openresty20261117|2.1.ROLLING|Compound version number '2.1+openresty20261117'|
 |luksmeta|10|11||
 |lutok|0.6.1|0.7.1||
 |lvm2|2.03.35|2.03.44||
@@ -526,6 +529,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |oath-toolkit|2.6.14|2.6.15||
 |obs-build|20260623|20261204||
 |ollama|0.40.7|0.40.21||
+|onnx|1.20.1|1.23.2||
 |open-vmdk|0.3.12|3.0.1||
 |openal-soft|1.25.1|1.25.2||
 |openblas|0.3.31|0.3.34||
@@ -536,12 +540,10 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |openjdk-25|25.0.5.8|jdk-25.0.6+5||
 |openjdk-latest|27.0.1.1.4|jdk-25.0.6+5||
 |openssh|10.5p1|10.6p2||
-|openssl|4.1.0|4.0.2|Possible downgrade from the current version (4.1.0 -> 4.0.2)|
 |openvpn|2.7.9|2.7.10||
 |openvswitch|3.5.1|4.0.0||
 |openzl|0.1.0|0.3.0||
 |opus|1.5.2|1.6.1||
-|os-prober|1.83|1.85||
 |osc|1.21.0|1.28.0||
 |osinfo-db|20250606|20260812||
 |otf2bdf|3.1|3.1_p1|Possible downgrade from the current version (3.1 -> 3.1_p1)|
@@ -568,13 +570,11 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |policycoreutils|3.11|3.12||
 |polkit|126|128||
 |poppler|25.11.0|26.12.0||
-|ppp|2.5.4|2.5.5||
 |psutils|2.10|3.3.17||
 |pthreadpool|0<br>+git20260202.|0.1|Compound version number '0+git20260202.'<br>Version number indicates a snapshot (+git) is used|
 |pulseaudio-qt|1.8.1|1.9.0||
-|pv|1.10.5|1.12.7||
 |pybind11|3.0.1|3.1.0||
-|python|3.14.9|3.15.2||
+|python|3.14.9|3.15.3||
 |python-accelerate|1.13.0|1.16.0||
 |python-aiohappyeyeballs|2.6.1|2.7.1||
 |python-aiolimiter|1.2.1|1.3.0||
@@ -599,8 +599,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-blis|1.3.3|release-v1.3.4||
 |python-blivet|3.13.1|blivet-3.14.2|Possible downgrade from the current version (3.13.1 -> blivet-3.14.2)|
 |python-blobfile|3.2.0|3.3.0||
-|python-boto3|1.43.115|1.44.20||
-|python-botocore|1.43.115|1.44.20||
+|python-boto3|1.43.115|1.44.21||
+|python-botocore|1.43.115|1.44.21||
 |python-cachetools|7.1.1|8.0.5||
 |python-chardet|7.4.3|7.7.0||
 |python-charset-normalizer|3.5.2|3.5.3||
@@ -634,12 +634,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-gevent|26.4.0|26.9.0||
 |python-greenlet|3.4.0|3.5.6||
 |python-gssapi|1.11.1|1.12.0||
-|python-hf-xet|1.5.2|1.8.0||
+|python-hf-xet|1.5.2|1.8.2||
 |python-hiredis|3.3.1|3.5.0||
 |python-httplib2|0.32.0|0.32.1||
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.6.0||
-|python-hypothesis|6.152.4|6.170.33||
+|python-hypothesis|6.152.4|6.170.34||
 |python-idna|3.20|3.21||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -669,7 +669,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-munkres|1.1.4|release-1.1.4|Possible downgrade from the current version (1.1.4 -> release-1.1.4)|
 |python-murmurhash|1.0.15|release-v1.0.16|Possible downgrade from the current version (1.0.15 -> release-v1.0.16)|
 |python-mypy-extensions|1.1.0|1.2.0||
-|python-narwhals|2.15.0|2.30.0||
+|python-narwhals|2.15.0|2.31.0||
 |python-networkx|3.6.1|networkx-3.7|Possible downgrade from the current version (3.6.1 -> networkx-3.7)|
 |python-nibabel|5.4.2|5.5.0||
 |python-nipype|1.11.0|1.12.0||
@@ -680,6 +680,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-orjson|3.11.7|3.13.0||
 |python-packaging|25.0|26.4||
 |python-paramiko|5.0.0|5.1.0||
+|python-parso|0.8.7|0.8.8||
 |python-peft|0.19.1|0.22.0||
 |python-phonemizer|3.3.0|3.6.0||
 |python-pip|26.2.2|26.3||
@@ -741,7 +742,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pyxbe|1.0.3|1.0.4||
 |python-rdflib|7.5.0|7.6.0||
 |python-redis|7.4.0|8.2.1b2||
-|python-regex|2026.1.15|2026.12.6||
+|python-regex|2026.1.15|2026.12.8||
 |python-requests|2.33.1|2.34.2||
 |python-responses|0.26.0|0.26.3||
 |python-reuse|6.2.0|6.3.0||
@@ -788,7 +789,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-tzlocal|5.3.1|5.4.5||
 |python-urlgrabber|4.1.0|urlgrabber-4-1-0||
 |python-uvicorn|0.46.0|0.56.0||
-|python-uvloop|0.22.1|0.23.0||
+|python-uvloop|0.22.1|0.24.0||
 |python-versioneer|0.29|0.30||
 |python-virtualenv|21.7.4|21.16.0||
 |python-w3lib|2.4.1|2.6.0||
@@ -813,7 +814,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rdfind|1.7.0|1.8.0||
 |rdma-core|65.0|66.0||
 |re2|2025.11.05|2026-12-08||
-|re2c|4.3|4.6||
 |recode|3.7.15|3.7.17||
 |rest|0.10.2|2.6.9||
 |rocblas|7.2.4|14.3.0||
@@ -831,7 +831,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rpm|6.0.1|6.1.0-release||
 |rpmlint|2.8.0|2.10.0||
 |rrdtool|1.9.0|1.11.0||
-|rsyslog|8.2510.0|8.2610.0||
+|rsync|3.5.1|3.5.2||
+|rsyslog|8.2510.0|8.2612.1||
 |ruby|4.0.4|4.0.10||
 |runc|1.4.3|1.6.0||
 |rust|1.99.1|1.100.1||
@@ -879,7 +880,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |sg3_utils|1.48|1.49||
 |shaderc|2026.1|2026.5||
 |shadow|4.19.4|4.20.4||
-|shared-mime-info|2.4|2.5.1||
 |shim|16.1<br>+git20260715.0a88e2a|16.1|Compound version number '16.1+git20260715.0a88e2a'<br>Version number indicates a snapshot (+git) is used|
 |signon-plugin-oauth2|0.25<br>+git20210102.|0.25|Compound version number '0.25+git20210102.'<br>Version number indicates a snapshot (+git) is used|
 |simdjson|5.0.8|5.4.1||
@@ -899,7 +899,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |srt|1.5.4|1.5.7||
 |sscg|4.0.3|4.0.4||
 |strace|6.19|7.3||
-|stress-ng|0.20.01|0.22.02||
+|stress-ng|0.20.01|0.22.03||
 |strongswan|6.1.0|6.2.0||
 |swig|4.4.1|4.5.1||
 |swtpm|0.10.1|0.10.2||
@@ -939,7 +939,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.1||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1491||
+|vim|9.2.1201|9.2.1493||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.370||
