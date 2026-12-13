@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797134067?label=Updated)
+![Relative date](https://img.shields.io/date/1797187877?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -12,7 +12,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |accounts-qml-module|0.7<br>+git20231216.|0.7|Compound version number '0.7+git20231216.'<br>Version number indicates a snapshot (+git) is used|
 |accountsservice|23.13.9|26.27.3||
 |acl|2.3.2|2.4.0||
-|aide|0.19.3|0.19.5||
+|aide|0.19.3|0.19.6||
 |alsa-lib|1.2.15.3|1.2.16.1||
 |arrow|24.0.0|60.2.0||
 |asmjit|0<br>+git20260104.|0.2.2|Compound version number '0+git20260104.'<br>Version number indicates a snapshot (+git) is used|
@@ -199,14 +199,14 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-go-ldap-ldap|3.4.13|3.4.15||
 |go-github-go-openapi-jsonpointer|1.0.2|1.0.4||
 |go-github-go-openapi-jsonreference|1.0.3|1.0.4||
-|go-github-go-openapi-spec|0.22.6|1.0.2||
-|go-github-go-openapi-swag|0.26.1|yamlutils/v0.29.3||
+|go-github-go-openapi-spec|0.22.6|1.0.3||
+|go-github-go-openapi-swag|0.26.1|yamlutils/v0.30.0||
 |go-github-go-openapi-testify|2.3.0|2.8.2||
 |go-github-go-playground-locales|0.14.1|0.14.2||
 |go-github-go-playground-validator-v10|10.30.5|10.30.6||
 |go-github-go-redis-redis|9.18.0|9.24.1||
 |go-github-go-sql-driver-mysql|1.10.1|1.11.0||
-|go-github-gobwas-ws|1.4.0|1.5.0||
+|go-github-gobwas-ws|1.4.0|1.6.0||
 |go-github-godbus-dbus|5.2.2|5.2.4||
 |go-github-golang-freetype|0<br>+git20260106.e2365df|release|Compound version number '0+git20260106.e2365df'<br>Version number indicates a snapshot (+git) is used<br>Versions not comparable: `0+git20260106.e2365df` and `release`|
 |go-github-golang-jwt-jwt-v5|5.3.1|5.4.0||
@@ -614,7 +614,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-fastapi|0.136.1|0.168.0||
 |python-fastavro|1.12.1|1.14.0||
 |python-fastjsonschema|2.21.2|2.22.3||
-|python-filelock|3.29.0|4.5.2||
+|python-filelock|3.29.0|4.5.3||
 |python-fsspec|2026.6.0|2026.9.0||
 |python-gevent|26.4.0|26.9.0||
 |python-greenlet|3.4.0|3.5.6||
@@ -639,6 +639,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-langtable|0.0.70|0.0.72||
 |python-libclang|18.1.1|llvm-18.1.1||
 |python-librt|0.7.8|0.17.0||
+|python-linkify-it-py|2.2.0|2.2.1||
 |python-loguru|0.7.3|0.8.0||
 |python-lxml|6.1.1|lxml-6.2.1||
 |python-marisa-trie|1.3.1|1.4.2||
@@ -685,13 +686,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-puremagic|2.2.0|2.3.0||
 |python-pyarrow|23.0.1|26.0.1||
 |python-pyasn1|0.6.4|0.6.5||
-|python-pybase64|1.4.3|1.5.2||
+|python-pybase64|1.4.3|1.5.3||
 |python-pybind11-stubgen|2.5.5|3.0.0||
 |python-pycares|5.0.1|5.2.1||
 |python-pycdlib|1.16.0|1.23.0||
 |python-pycparser|3.0|release_v3.12||
-|python-pycryptodome|3.23.0|4.7.0||
-|python-pycryptodomex|3.23.0|4.7.0||
+|python-pycryptodome|3.23.0|4.8.0||
+|python-pycryptodomex|3.23.0|4.8.0||
 |python-pycurl|7.45.7|7.49.1||
 |python-pydantic-core|2.50.5|2.41.5|Possible downgrade from the current version (2.50.5 -> 2.41.5)|
 |python-pydantic-settings|2.15.0|2.16.4||
