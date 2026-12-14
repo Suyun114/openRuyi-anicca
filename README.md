@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797187877?label=Updated)
+![Relative date](https://img.shields.io/date/1797237048?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -19,7 +19,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |asn1c|0.9.28|0.9.29||
 |aspell|0.60.8.2|0.60.8.3||
 |at-spi2-core|2.58.2|2.62.2||
-|atf|0.23|0.27.0||
+|atf|0.23|0.27.1||
 |atkmm|2.28.5|2.36.4||
 |audit|4.2.1|4.2.2||
 |augeas|1.14.1|1.15.0||
@@ -167,7 +167,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-aws-smithy-go|1.28.2|1.30.0||
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.1.1||
-|go-github-buger-jsonparser|1.2.0|1.6.1||
+|go-github-buger-jsonparser|1.2.0|1.7.0||
 |go-github-cenkalti-backoff|5.0.3|7.0.3||
 |go-github-cespare-xxhash|1.1.0|2.3.0||
 |go-github-charmbracelet-bubbletea|1.3.10|2.3.0||
@@ -242,7 +242,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-olekukonko-ll|0.1.3|0.1.10||
 |go-github-olekukonko-tablewriter-v0|0.0.5|1.1.5||
 |go-github-philhofer-fwd|1.2.0|1.2.1||
-|go-github-pierrec-lz4-v4|4.1.30|4.1.35||
+|go-github-pierrec-lz4-v4|4.1.30|4.2.0-pre.1||
 |go-github-pkg-sftp|1.13.11|1.13.13||
 |go-github-pmezard-go-difflib|1.0.1<br>+git20260721.5d4384e|1.0.0|Compound version number '1.0.1+git20260721.5d4384e'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (1.0.1+git20260721.5d4384e -> 1.0.0)|
 |go-github-prometheus-client-golang|1.23.2<br>+git20260717.78262a7|1.25.0|Compound version number '1.23.2+git20260717.78262a7'<br>Version number indicates a snapshot (+git) is used|
@@ -426,7 +426,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libsigsegv|2.15|2.16||
 |libsodium|1.0.20|1.0.22||
 |libsolv|0.7.37|0.7.41||
-|libsoup|3.7.1|3.8.1||
+|libsoup|3.7.1|3.8.2||
 |libspiro|20240903|20261208||
 |libstoragemgmt|1.10.2|1.12.0||
 |libtatsu|1.0.5|1.1.1||
@@ -572,7 +572,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-anyio|4.15.1|4.16.0||
 |python-apscheduler|3.11.2|3.11.3||
 |python-archinfo|10.0.0|10.0.8||
-|python-argcomplete|3.6.3|3.9.1||
+|python-argcomplete|3.6.3|3.9.2||
 |python-arpy|2.3.0|2.4.0||
 |python-asgiref|3.11.1|3.13.0||
 |python-asttokens|3.0.1|3.0.2||
@@ -624,7 +624,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httplib2|0.32.0|0.32.1||
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.7.0||
-|python-hypothesis|6.152.4|6.173.2||
+|python-hypothesis|6.152.4|6.173.3||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -681,7 +681,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-propcache|0.4.1|0.5.4||
 |python-protobuf|7.36.2|7.37.0||
 |python-prov|2.1.1|3.3.1||
-|python-puccinialin|0.1.11|0.1.14||
+|python-puccinialin|0.1.11|0.1.15||
 |python-pure-eval|0.2.3|0.2.4||
 |python-puremagic|2.2.0|2.3.0||
 |python-pyarrow|23.0.1|26.0.1||
@@ -905,6 +905,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |unifont|16.0.04|18.0.02||
 |universal-ctags|6.2.0|6.2.20260621.0||
 |unrar-free|0.3.3|0.8.0||
+|upower|1.91.5|1.91.6||
 |usbutils|018|020||
 |usermode|1.114|usermode-1.114|Possible downgrade from the current version (1.114 -> usermode-1.114)|
 |userspace-rcu|0.15.3|0.15.7||
