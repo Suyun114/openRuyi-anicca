@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797476551?label=Updated)
+![Relative date](https://img.shields.io/date/1797500060?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -78,7 +78,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cups|2.4.20|2.4.21||
 |curl|8.23.0|8.24.0||
 |curl-impersonate-chrome|0.7.0|2.4.2||
-|date|3.0.4|3.7.0||
+|date|3.0.4|3.7.1||
 |dav1d|1.5.3|1.5.5||
 |db|6.2.32|18.1.40||
 |dbus|1.16.6|5.2.4||
@@ -390,7 +390,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libical|4.0.7|4.0.9||
 |libiconv|1.19|1.19.1||
 |libimobiledevice-glue|1.3.2|1.3.3||
-|libinput|1.32.0|1.33.0||
+|libinput|1.32.0|1.33.1||
 |libisoburn|1.5.6|1.5.8.pl02||
 |libisofs|1.5.6|1.5.8.pl02||
 |libjwt|3.6.1|3.8.0||
@@ -627,7 +627,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httplib2|0.32.0|0.32.1||
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.7.0||
-|python-hypothesis|6.152.4|6.177.0||
+|python-hypothesis|6.152.4|6.177.1||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -725,7 +725,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pytest-timeout|2.4.0|2.5.0||
 |python-pytest-xdist|3.8.0|3.9.0||
 |python-python-dateutil|2.9.0.post0|4.0.0||
-|python-python-multipart|0.0.32|0.0.34||
+|python-python-multipart|0.0.32|0.0.35||
 |python-python-pam|2.1.1|2.1.2||
 |python-python-slugify|9.1.0|9.2.1||
 |python-pyvex|10.0.5|10.0.9||
@@ -964,7 +964,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |vulkan-loader|1.4.357.0|1.4.371||
 |vulkan-tools|1.4.357.0|1.4.371||
 |vulkan-utility-libraries|1.4.357.0|1.4.371||
-|vulkan-validation-layers|1.4.357.0|1.4.371||
+|vulkan-validation-layers|1.4.357.0|nightly|Versions not comparable: `1.4.357.0` and `nightly`|
 |wabt|1.0.39|1.0.42||
 |wavpack|5.8.1|5.9.0||
 |wayback|0.3|0.5.1||
@@ -975,7 +975,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |wlroots|0.20.2|0.20.3||
 |woff2|1.0.2|1.0.3||
 |wolfssl|5.8.2|5.9.4-stable||
-|wpa_supplicant|2.12.1|2.12.2||
 |wtmpdb|0.74.0|0.81.0||
 |wyhash|4|wyhash_final4|Versions not comparable: `4` and `wyhash_final4`|
 |xdg-desktop-portal|1.22.1|1.22.2||
