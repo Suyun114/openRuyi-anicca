@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797500060?label=Updated)
+![Relative date](https://img.shields.io/date/1797524275?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -54,7 +54,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |chrony|4.8|4.9||
 |cifs-utils|7.5|7.9||
 |ck|0.7.2|2.6.4||
-|clevis|23|25||
+|clevis|23|26||
 |cloud-hypervisor|52.0<br>+git20260608.|55.0|Compound version number '52.0+git20260608.'<br>Version number indicates a snapshot (+git) is used|
 |cloud-init|25.3|26.2.1||
 |cloud-utils|0.33|0.34||
@@ -122,7 +122,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fio|3.42|3.43||
 |firewalld|2.4.1|2.5.2||
 |flatbuffers|25.12.19|26.12.11||
-|flex|2.6.4|2.7.22||
+|flex|2.6.4|2.7.23||
 |fmt|12.1.0|12.2.1||
 |fonts-dejavu|2.37|ersion_2_37|Possible downgrade from the current version (2.37 -> ersion_2_37)|
 |fonts-noto|2026.01.01|noto-monthly-release-2026.12.01||
@@ -164,7 +164,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-apache-thrift|0.24.0|0.25.0||
 |go-github-apparentlymart-go-textseg|16.0.0|17.0.1||
 |go-github-asaskevich-govalidator|11.0.1|12.0.0||
-|go-github-aws-smithy-go|1.28.2|1.31.1||
+|go-github-aws-smithy-go|1.28.2|1.31.2||
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.2.0||
 |go-github-buger-jsonparser|1.2.0|1.7.0||
@@ -184,14 +184,14 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-coreos-go-oidc|3.17.0|3.22.0||
 |go-github-coreos-go-systemd|22.7.0|22.8.0||
 |go-github-davecgh-go-spew|1.1.2<br>+git20260721.d8f796a|1.1.1|Compound version number '1.1.2+git20260721.d8f796a'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (1.1.2+git20260721.d8f796a -> 1.1.1)|
-|go-github-dlclark-regexp2|1.12.0|2.14.0||
+|go-github-dlclark-regexp2|1.12.0|2.15.0||
 |go-github-docker-go-connections|0.8.1|0.8.2||
 |go-github-dougm-pretty|2011.12.22|go.weekly.2011-12-22||
 |go-github-emirpasic-gods|1.18.1|2.0.0-alpha||
 |go-github-emirpasic-gods-v2|2.0.0~alpha|2.0.0-alpha||
 |go-github-etcd-io-bbolt|1.5.0|1.5.1||
 |go-github-etcd-io-raft|3.6.0|3.7.0||
-|go-github-gabriel-vasile-mimetype|1.4.13|1.4.16||
+|go-github-gabriel-vasile-mimetype|1.4.13|1.4.17-rc1||
 |go-github-gin-contrib-cors|1.7.9|1.7.11||
 |go-github-gin-contrib-sse|1.1.2|1.2.1||
 |go-github-gin-gonic-gin|1.8.1|1.12.0||
@@ -212,7 +212,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-golang-jwt-jwt-v5|5.3.1|5.4.0||
 |go-github-google-flatbuffers|25.12.19|26.12.11||
 |go-github-gorilla-websocket|1.5.4<br>+git20260721.e064f32|1.5.3|Compound version number '1.5.4+git20260721.e064f32'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (1.5.4+git20260721.e064f32 -> 1.5.3)|
-|go-github-grpc-ecosystem-grpc-gateway|2.27.7|2.34.0||
+|go-github-grpc-ecosystem-grpc-gateway|2.27.7|2.35.0||
 |go-github-hashicorp-go-bexpr|0.1.16|0.1.17||
 |go-github-hashicorp-go-immutable-radix|1.3.1|2.1.0||
 |go-github-hashicorp-go-msgpack|0.5.5|2.1.5||
@@ -492,8 +492,10 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |msgpack|3.1.0|5.4.1||
 |mstflint|4.34.0.2|4.38.1-1||
 |mtd-utils|2.3.0|2.3.1||
+|mtr|0.96|0.97||
 |mujs|1.3.9|1.3.11||
 |mupdf|1.27.2|1.28.7||
+|nano|9.3|9.4||
 |nasm|3.01|3.02||
 |ncurses|6.5|6.6||
 |ndctl|83|86||
@@ -550,7 +552,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |perl|5.42.0|5.44.0||
 |perl-rpm-packaging|1.2|1.3||
 |pesign|116|117||
-|php|8.5.12|8.6.0||
+|php|8.5.12|8.6.1||
 |picoclaw|0.2.3|nightly|Versions not comparable: `0.2.3` and `nightly`|
 |picocom|2024.07|2024-07||
 |pinentry|1.3.2|4.0.1||
@@ -614,7 +616,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-exceptiongroup|1.3.1|1.3.2||
 |python-executing|2.2.1|2.3.0||
 |python-expandvars|1.1.2|1.25.1||
-|python-fastapi|0.136.1|0.168.1||
+|python-fastapi|0.136.1|0.168.2||
 |python-fastavro|1.12.1|1.14.0||
 |python-fastjsonschema|2.21.2|2.22.3||
 |python-filelock|3.29.0|4.6.1||
@@ -626,7 +628,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-hiredis|3.3.1|3.5.0||
 |python-httplib2|0.32.0|0.32.1||
 |python-httpx|0.28.1|0.29.0||
-|python-huggingface-hub|1.32.0|2.7.0||
+|python-huggingface-hub|1.32.0|2.8.0||
 |python-hypothesis|6.152.4|6.177.1||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
@@ -642,7 +644,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-langtable|0.0.70|0.0.72||
 |python-libclang|18.1.1|llvm-18.1.1||
 |python-librt|0.7.8|0.17.0||
-|python-linkify-it-py|2.2.0|2.2.1||
+|python-linkify-it-py|2.2.0|2.2.2||
 |python-linux-procfs|0.7.4|0.7.5||
 |python-loguru|0.7.3|0.8.0||
 |python-lxml|6.1.1|lxml-6.2.1||
@@ -662,8 +664,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-nibabel|5.4.2|5.5.0||
 |python-nipype|1.11.0|1.12.0||
 |python-numpy|2.4.6|2.6.0rc1||
-|python-opentelemetry-api|1.45.2|1.46.1||
-|python-opentelemetry-semantic-conventions|0.66b2|1.46.1||
+|python-opentelemetry-api|1.45.2|1.46.2||
+|python-opentelemetry-semantic-conventions|0.66b2|1.46.2||
 |python-ordered-set|4.1.0|release/4.1.0||
 |python-orjson|3.11.7|3.13.0||
 |python-paramiko|5.0.0|5.1.0||
@@ -725,7 +727,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pytest-timeout|2.4.0|2.5.0||
 |python-pytest-xdist|3.8.0|3.9.0||
 |python-python-dateutil|2.9.0.post0|4.0.0||
-|python-python-multipart|0.0.32|0.0.35||
+|python-python-multipart|0.0.32|0.0.36||
 |python-python-pam|2.1.1|2.1.2||
 |python-python-slugify|9.1.0|9.2.1||
 |python-pyvex|10.0.5|10.0.9||
@@ -795,40 +797,40 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |qemu|11.1.2|11.2.0||
 |qhull|8.1~alpha6|8.0.2|Possible downgrade from the current version (8.1~alpha6 -> 8.0.2)|
 |qmpbackup|0.52|0.68||
-|qt6-qt5compat|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtcharts|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtcoap|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtconnectivity|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtdatavis3d|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtdeclarative|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtgrpc|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qthttpserver|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtimageformats|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtlanguageserver|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtlocation|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtlottie|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtmqtt|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtnetworkauth|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtopcua|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtpositioning|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtquick3d|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtquick3dphysics|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtquickeffectmaker|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtquicktimeline|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtremoteobjects|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtscxml|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtsensors|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtserialbus|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtserialport|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtshadertools|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtspeech|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qttranslations|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtvirtualkeyboard|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtwayland|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtwebchannel|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
+|qt6-qt5compat|6.12.1|6.13.0-beta1||
+|qt6-qtcharts|6.12.1|6.13.0-beta1||
+|qt6-qtcoap|6.12.1|6.13.0-beta1||
+|qt6-qtconnectivity|6.12.1|6.13.0-beta1||
+|qt6-qtdatavis3d|6.12.1|6.13.0-beta1||
+|qt6-qtdeclarative|6.12.1|6.13.0-beta1||
+|qt6-qtgrpc|6.12.1|6.13.0-beta1||
+|qt6-qthttpserver|6.12.1|6.13.0-beta1||
+|qt6-qtimageformats|6.12.1|6.13.0-beta1||
+|qt6-qtlanguageserver|6.12.1|6.13.0-beta1||
+|qt6-qtlocation|6.12.1|6.13.0-beta1||
+|qt6-qtlottie|6.12.1|6.13.0-beta1||
+|qt6-qtmqtt|6.12.1|6.13.0-beta1||
+|qt6-qtnetworkauth|6.12.1|6.13.0-beta1||
+|qt6-qtopcua|6.12.1|6.13.0-beta1||
+|qt6-qtpositioning|6.12.1|6.13.0-beta1||
+|qt6-qtquick3d|6.12.1|6.13.0-beta1||
+|qt6-qtquick3dphysics|6.12.1|6.13.0-beta1||
+|qt6-qtquickeffectmaker|6.12.1|6.13.0-beta1||
+|qt6-qtquicktimeline|6.12.1|6.13.0-beta1||
+|qt6-qtremoteobjects|6.12.1|6.13.0-beta1||
+|qt6-qtscxml|6.12.1|6.13.0-beta1||
+|qt6-qtsensors|6.12.1|6.13.0-beta1||
+|qt6-qtserialbus|6.12.1|6.13.0-beta1||
+|qt6-qtserialport|6.12.1|6.13.0-beta1||
+|qt6-qtshadertools|6.12.1|6.13.0-beta1||
+|qt6-qtspeech|6.12.1|6.13.0-beta1||
+|qt6-qttranslations|6.12.1|6.13.0-beta1||
+|qt6-qtvirtualkeyboard|6.12.1|6.13.0-beta1||
+|qt6-qtwayland|6.12.1|6.13.0-beta1||
+|qt6-qtwebchannel|6.12.1|6.13.0-beta1||
 |qt6-qtwebengine|6.140.0|6.8.6-lts-lgpl|Possible downgrade from the current version (6.140.0 -> 6.8.6-lts-lgpl)|
-|qt6-qtwebsockets|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
-|qt6-qtwebview|6.12.1|6.8.6-lts-lgpl|Possible downgrade from the current version (6.12.1 -> 6.8.6-lts-lgpl)|
+|qt6-qtwebsockets|6.12.1|6.13.0-beta1||
+|qt6-qtwebview|6.12.1|6.13.0-beta1||
 |qtkeychain|0.16.0|0.18.0||
 |rapidjson|1.1.0.24b5e7a|1.1.0|Possible downgrade from the current version (1.1.0.24b5e7a -> 1.1.0)|
 |rdfind|1.7.0|1.8.0||
@@ -888,7 +890,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rust-wit-parser-0.244|0.244.0|1.264.0||
 |ruyi|0.46.0|0.56.0-beta.20261217||
 |safeint|3.0.28a|3.24||
-|samba|4.25.1|4.25.3||
+|samba|4.25.1|4.25.4||
 |scap-security-guide|0.1.80|0.1.83||
 |scons|4.10.1|4.11.1||
 |sdbus-cpp|2.1.0|2.4.0||
@@ -926,6 +928,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |systemd|262.2|0.11.1|Possible downgrade from the current version (262.2 -> 0.11.1)|
 |systemtap|5.5|5.6||
 |taglib|2.1.1|2.3.2||
+|talloc|2.5.0|2.6.0||
 |tar|1.35|8.1.9||
 |tbb|2022.3.0|2023.2.0||
 |tcl|8.6.16|9.1.0||
