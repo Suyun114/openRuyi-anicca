@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797574433?label=Updated)
+![Relative date](https://img.shields.io/date/1797601179?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -73,7 +73,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |crash|9.0.1|9.0.3||
 |createrepo_c|1.2.4|1.2.6||
 |crontabs|1.11|crontabs-20190603||
-|crun|1.28|1.31||
+|crun|1.28|1.32||
 |cryptsetup|2.8.6|2.8.9||
 |cunit|2.1.3|2.1-3||
 |cups|2.4.20|2.4.21||
@@ -114,6 +114,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |expect|5.45.4|30.5.2||
 |f2fs-tools|1.16.0|1.17.0||
 |fast_float|8.2.5|9.0.1||
+|fastfetch|2.72.0|2.73.0||
 |fdk-aac|2.0.3|3.0.0||
 |fdupes|2.4.0|2.5.2||
 |ffmpeg|9.0.2|9.1||
@@ -123,7 +124,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fio|3.42|3.43||
 |firewalld|2.4.1|2.5.2||
 |flatbuffers|25.12.19|26.12.11||
-|flex|2.6.4|2.7.23||
+|flex|2.6.4|2.7.24||
 |fmt|12.1.0|12.2.1||
 |fonts-dejavu|2.37|ersion_2_37|Possible downgrade from the current version (2.37 -> ersion_2_37)|
 |fonts-noto|2026.01.01|noto-monthly-release-2026.12.01||
@@ -180,7 +181,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-chewxy-math32|1.11.2|1.12.0||
 |go-github-cloudykit-jet|6.3.2|6.3.3||
 |go-github-codegangsta-inject|1.0~rc1|1.0-rc1||
-|go-github-coder-websocket|1.8.15|1.8.16||
+|go-github-coder-websocket|1.8.15|1.8.17||
 |go-github-containerd-typeurl|2.2.3|2.3.0||
 |go-github-coreos-go-oidc|3.17.0|3.22.0||
 |go-github-coreos-go-systemd|22.7.0|22.8.0||
@@ -193,7 +194,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-envoyproxy-protoc-gen-validate|1.3.3|1.3.4||
 |go-github-etcd-io-bbolt|1.5.0|1.5.1||
 |go-github-etcd-io-raft|3.6.0|3.7.0||
-|go-github-gabriel-vasile-mimetype|1.4.13|1.4.17-rc1||
+|go-github-gabriel-vasile-mimetype|1.4.13|1.4.17||
 |go-github-gin-contrib-cors|1.7.9|1.7.11||
 |go-github-gin-contrib-sse|1.1.2|1.2.1||
 |go-github-gin-gonic-gin|1.8.1|1.12.0||
@@ -411,7 +412,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libnbd|1.23.13|1.25.9||
 |libnfs|6.0.2|8.1.0||
 |libnl|3.11.0|3.12.0||
-|libnvme|1.16.1|1.16.2||
+|libnvme|1.16.1|1.17||
 |libpaper|2.2.6|2.3.0||
 |libpcap|1.10.7|1.11.1||
 |libpciaccess|0.18|0.19.1||
@@ -456,10 +457,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.3|Possible downgrade from the current version (7.3.8 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
-|log4cxx|1.6.1|1.8.0||
+|log4cxx|1.6.1|2.0.0||
 |lshw|B.02.20|02.20||
 |lsof|4.99.6|4.99.7||
 |lsscsi|0.32|0.33||
@@ -523,8 +523,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nvme-cli|3.1|3.3||
 |oath-toolkit|2.6.14|2.6.15||
 |obs-build|20260623|20261204||
-|ollama|0.40.7|0.40.23||
-|onnx|1.20.1|1.23.2||
+|ollama|0.40.7|0.40.24||
+|onnx|1.20.1|1.24.0||
 |open-vmdk|0.3.12|3.0.1||
 |openal-soft|1.25.1|1.25.2||
 |openblas|0.3.31|0.3.34||
@@ -590,7 +590,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-bcrypt|5.0.0|5.1.0||
 |python-beniget|0.5.0|0.5.1||
 |python-bibtexparser|2.0.1|2.1.0||
-|python-bitarray|3.8.0|3.12.5||
+|python-bitarray|3.8.0|3.13.0||
 |python-bitstring|4.3.1|5.0.0||
 |python-blis|1.3.4|release-v1.3.4|Possible downgrade from the current version (1.3.4 -> release-v1.3.4)|
 |python-blivet|3.13.1|blivet-3.14.2|Possible downgrade from the current version (3.13.1 -> blivet-3.14.2)|
@@ -608,7 +608,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-cryptography|50.0.2|51.0.1||
 |python-csvw|4.0.0|4.2.0||
 |python-cymem|2.0.16|release-v2.0.16|Possible downgrade from the current version (2.0.16 -> release-v2.0.16)|
-|python-dashscope|1.25.11|2.1.6||
+|python-dashscope|1.25.11|2.1.7||
 |python-datasets|5.0.1|5.2.0||
 |python-decorator|5.2.1|5.3.2||
 |python-deprecated|1.3.1|3.0.1||
@@ -714,7 +714,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pylsqpack|1.0.0|1.1.3||
 |python-pymilvus|2.6.16|2.6.19||
 |python-pymongo|4.19.0|4.20.3||
-|python-pymupdf|1.27.2|2.2||
+|python-pymupdf|1.27.2|2.3||
 |python-pyopenssl|26.4.0|26.5.1||
 |python-pyparsing|3.3.2|3.3.4||
 |python-pyproject-metadata|0.9.1|0.12.1||
@@ -732,13 +732,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pytest-timeout|2.4.0|2.5.0||
 |python-pytest-xdist|3.8.0|3.9.0||
 |python-python-dateutil|2.9.0.post0|4.0.0||
-|python-python-multipart|0.0.32|0.0.36||
+|python-python-multipart|0.0.32|0.0.37||
 |python-python-pam|2.1.1|2.1.2||
 |python-python-slugify|9.1.0|9.2.1||
 |python-pyvex|10.0.5|10.0.9||
 |python-pyxbe|1.0.3|1.0.4||
 |python-rdflib|7.5.0|7.6.0||
-|python-redis|7.4.0|8.2.1||
+|python-redis|7.4.0|8.3.0b1||
 |python-regex|2026.1.15|2026.12.10||
 |python-requests|2.33.1|2.34.2||
 |python-responses|0.26.0|0.26.3||
@@ -863,7 +863,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rsync|3.5.1|3.5.2||
 |rsyslog|8.2510.0|8.2612.1||
 |ruby|4.0.4|4.0.10||
-|runc|1.4.3|1.6.0||
+|runc|1.4.3|1.6.1||
 |rust|1.99.1|1.100.1||
 |rust-ahash-0.8|0.8.12|0.8.17||
 |rust-errno-0.3|0.3.14|0.3.15||
@@ -969,9 +969,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
-|vulkan-loader|1.4.357.0|1.4.371||
-|vulkan-tools|1.4.357.0|1.4.371||
-|vulkan-utility-libraries|1.4.357.0|1.4.371||
+|vulkan-loader|1.4.357.0|1.4.372||
+|vulkan-tools|1.4.357.0|1.4.372||
+|vulkan-utility-libraries|1.4.357.0|1.4.372||
 |vulkan-validation-layers|1.4.357.0|nightly|Versions not comparable: `1.4.357.0` and `nightly`|
 |wabt|1.0.39|1.0.42||
 |wavpack|5.8.1|5.9.0||
