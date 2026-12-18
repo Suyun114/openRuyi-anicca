@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797601179?label=Updated)
+![Relative date](https://img.shields.io/date/1797619186?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -72,6 +72,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cracklib|2.10.3|2.10.4-gpg||
 |crash|9.0.1|9.0.3||
 |createrepo_c|1.2.4|1.2.6||
+|cronie|1.7.2|1.8.0||
 |crontabs|1.11|crontabs-20190603||
 |crun|1.28|1.32||
 |cryptsetup|2.8.6|2.8.9||
@@ -132,7 +133,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fonts-noto-sans-cjk|2.004|Serif2.003|Possible downgrade from the current version (2.004 -> Serif2.003)|
 |fonts-noto-serif-cjk|2.003|Serif2.003||
 |fonts-sarasa-gothic|1.0.37|1.0.44||
-|freerdp|3.34.1|3.34.2||
+|freerdp|3.34.1|3.35.0||
 |freetype|2.14.3|2.15.0||
 |fribidi|1.0.16|1.0.18||
 |fuse3|3.18.2|fuse-3.18.3|Possible downgrade from the current version (3.18.2 -> fuse-3.18.3)|
@@ -146,6 +147,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |giflib|5.2.2|6.1.3||
 |git|2.54.0|2.56.1||
 |glfw|3.4|3.5.1||
+|glib|2.90.2|2.90.3||
 |glib-networking|2.80.1|2.90.1||
 |glibc|2.44<br>+git20261107.c5c6fc6f449d|2.44|Compound version number '2.44+git20261107.c5c6fc6f449d'<br>Version number indicates a snapshot (+git) is used|
 |glibmm|2.86.0|2.90.0||
@@ -420,6 +422,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libplasma|6.8.2|6.8.4||
 |libplist|2.7.0|2.8.1||
 |libpsl|0.21.5|0.23.3||
+|libpwquality|1.4.5|1.5.0||
 |libqmi|1.36.0|1.38.0||
 |libqrtr-glib|1.2.2|1.4.0||
 |librepo|1.21.1|1.22.1||
@@ -432,7 +435,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libsigc++2|2.12.2|3.8.1||
 |libsigsegv|2.15|2.16||
 |libsodium|1.0.20|1.0.22||
-|libsolv|0.7.37|0.7.41||
+|libsolv|0.7.37|0.7.42||
 |libsoup|3.7.1|3.8.2||
 |libspiro|20240903|20261208||
 |libstoragemgmt|1.10.2|1.12.0||
@@ -457,6 +460,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.3|Possible downgrade from the current version (7.3.8 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
+|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -603,7 +607,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-cloudpathlib|0.25.0|0.26.0||
 |python-cloudpickle|3.1.2|3.1.3||
 |python-colorlog|6.10.1|6.12.0||
-|python-configparser|7.2.0|7.3.0||
 |python-coverage|7.13.4|7.18.0||
 |python-cryptography|50.0.2|51.0.1||
 |python-csvw|4.0.0|4.2.0||
@@ -757,12 +760,13 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-setuptools-gettext|0.1.14|0.1.20||
 |python-setuptools-rust|1.12.1|1.14.0||
 |python-simpleline|1.9.0|1.9.2||
+|python-sip|6.17.3|6.17.4||
 |python-smart-open|7.6.1|10.0.5||
 |python-soundfile|0.13.1|0.14.0||
 |python-spacy|3.8.18|release-v3.8.21|Possible downgrade from the current version (3.8.18 -> release-v3.8.21)|
 |python-sqlparse|0.6.0|0.6.1||
 |python-srsly|2.5.6|3.0.1||
-|python-starlette|1.6.0|1.10.0||
+|python-starlette|1.6.0|1.11.0||
 |python-systemd|235|236||
 |python-tempita|0.6.0|0.6||
 |python-templated-dictionary|1.6|python-templated-dictionary-1.6-1|Possible downgrade from the current version (1.6 -> python-templated-dictionary-1.6-1)|
@@ -934,7 +938,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |systemtap|5.5|5.6||
 |taglib|2.1.1|2.3.2||
 |talloc|2.5.0|2.6.0||
-|tar|1.35|8.1.9||
+|tar|1.35|8.1.10||
 |tbb|2022.3.0|2023.2.0||
 |tcl|8.6.16|9.1.0||
 |tcsh|6.24.15|6.24.16||
@@ -965,14 +969,14 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1541||
+|vim|9.2.1201|9.2.1542||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
 |vulkan-loader|1.4.357.0|1.4.372||
 |vulkan-tools|1.4.357.0|1.4.372||
 |vulkan-utility-libraries|1.4.357.0|1.4.372||
-|vulkan-validation-layers|1.4.357.0|nightly|Versions not comparable: `1.4.357.0` and `nightly`|
+|vulkan-validation-layers|1.4.357.0|1.4.372||
 |wabt|1.0.39|1.0.42||
 |wavpack|5.8.1|5.9.0||
 |wayback|0.3|0.5.1||
