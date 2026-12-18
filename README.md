@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797552814?label=Updated)
+![Relative date](https://img.shields.io/date/1797574433?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -67,6 +67,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |console-setup|1.244|1.250||
 |containers-common|0.67.0|1.0.1||
 |coreutils|9.11|9.12||
+|cpp-httplib|0.63.0|0.72.0||
 |cpuinfo|0<br>+git20260202.|9.0.0|Compound version number '0+git20260202.'<br>Version number indicates a snapshot (+git) is used|
 |cracklib|2.10.3|2.10.4-gpg||
 |crash|9.0.1|9.0.3||
@@ -455,6 +456,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.3|Possible downgrade from the current version (7.3.8 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
+|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|1.8.0||
@@ -963,10 +965,10 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1540||
+|vim|9.2.1201|9.2.1541||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
-|vulkan-headers|1.4.357.0|1.4.371||
+|vulkan-headers|1.4.357.0|1.4.372||
 |vulkan-loader|1.4.357.0|1.4.371||
 |vulkan-tools|1.4.357.0|1.4.371||
 |vulkan-utility-libraries|1.4.357.0|1.4.371||
@@ -1000,7 +1002,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |yaml-cpp|0.8.0|0.9.0||
 |zchunk|1.5.3|1.5.5||
 |zfs|2.4.1|2.4.5||
-|zip|3.0|9.9.0||
+|zip|3.0|9.10.0||
 |zsh|5.9.1|5.9.2||
 |zstd|1.5.7|1.5.7.3||
 |zxing-cpp|3.2.0|3.2.2||
