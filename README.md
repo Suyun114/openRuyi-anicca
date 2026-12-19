@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797703574?label=Updated)
+![Relative date](https://img.shields.io/date/1797717299?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -248,7 +248,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-olekukonko-ll|0.1.3|0.1.10||
 |go-github-olekukonko-tablewriter-v0|0.0.5|1.1.5||
 |go-github-philhofer-fwd|1.2.0|1.2.1||
-|go-github-pierrec-lz4-v4|4.1.30|4.2.0-pre.1||
+|go-github-pierrec-lz4-v4|4.1.30|4.2.0||
 |go-github-pkg-sftp|1.13.11|1.13.13||
 |go-github-pmezard-go-difflib|1.0.1<br>+git20260721.5d4384e|1.0.0|Compound version number '1.0.1+git20260721.5d4384e'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (1.0.1+git20260721.5d4384e -> 1.0.0)|
 |go-github-prometheus-client-golang|1.23.2<br>+git20260717.78262a7|1.25.0|Compound version number '1.23.2+git20260717.78262a7'<br>Version number indicates a snapshot (+git) is used|
@@ -393,7 +393,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libffi|3.8.0|3.8.3||
 |libfontenc|1.1.8|1.1.10||
 |libgcrypt|1.12.4|1.12.5||
-|libgit2|1.9.7|1.9.8||
+|libgit2|1.9.7|2.0.0||
 |libgpg-error|1.61|1.62||
 |libical|4.0.7|4.0.9||
 |libiconv|1.19|1.19.1||
@@ -462,6 +462,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.3|Possible downgrade from the current version (7.3.8 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
+|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -971,7 +972,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1550||
+|vim|9.2.1201|9.2.1559||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
