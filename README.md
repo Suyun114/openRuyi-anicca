@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797645327?label=Updated)
+![Relative date](https://img.shields.io/date/1797665241?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -197,7 +197,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-etcd-io-bbolt|1.5.0|1.5.1||
 |go-github-etcd-io-raft|3.6.0|3.7.0||
 |go-github-gabriel-vasile-mimetype|1.4.13|1.4.17||
-|go-github-gin-contrib-cors|1.7.9|1.7.11||
+|go-github-gin-contrib-cors|1.7.9|1.7.12||
 |go-github-gin-contrib-sse|1.1.2|1.2.1||
 |go-github-gin-gonic-gin|1.8.1|1.12.0||
 |go-github-go-jose-go-jose-v4|4.1.4|4.1.9||
@@ -349,6 +349,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |labwc-tweaks|0.1.0|0.2.0||
 |lame|4.0|4.1||
 |lcms2|2.17|6.3.0||
+|ldns|1.9.0|1.9.2||
 |less|702|710||
 |libX11|1.8.13|1.8.14||
 |libXfont2|2.0.7|2.0.10||
@@ -425,6 +426,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libpwquality|1.4.5|1.5.0||
 |libqmi|1.36.0|1.38.0||
 |libqrtr-glib|1.2.2|1.4.0||
+|librepo|1.21.1|1.22.1||
 |libseccomp|2.6.1|2.6.2||
 |libsecret|0.21.7|0.21.8.2||
 |libselinux|3.10|3.12.1||
@@ -585,7 +587,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-anyio|4.15.1|4.16.0||
 |python-apscheduler|3.11.2|3.11.3||
 |python-archinfo|10.0.0|10.0.9||
-|python-argcomplete|3.6.3|3.9.2||
+|python-argcomplete|3.6.3|3.9.3||
 |python-arpy|2.3.0|2.4.0||
 |python-asgiref|3.11.1|3.14.0||
 |python-asttokens|3.0.1|3.0.2||
@@ -652,7 +654,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-langtable|0.0.70|0.0.72||
 |python-libclang|18.1.1|llvm-18.1.1||
 |python-librt|0.7.8|0.17.0||
-|python-linkify-it-py|2.2.0|2.2.2||
+|python-linkify-it-py|2.2.0|2.2.3||
 |python-linux-procfs|0.7.4|0.7.5||
 |python-loguru|0.7.3|0.8.0||
 |python-lxml|6.1.1|lxml-6.2.1||
@@ -969,7 +971,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1546||
+|vim|9.2.1201|9.2.1547||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
@@ -986,7 +988,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |whois|5.6.6|5.6.6.git|Possible downgrade from the current version (5.6.6 -> 5.6.6.git)|
 |wlroots|0.20.2|0.20.3||
 |woff2|1.0.2|1.0.3||
-|wolfssl|5.8.2|5.9.4-stable||
+|wolfssl|5.8.2|5.9.6-stable||
 |wtmpdb|0.74.0|0.81.0||
 |wyhash|4|wyhash_final4|Versions not comparable: `4` and `wyhash_final4`|
 |xdg-desktop-portal|1.22.1|1.22.2||
@@ -1007,7 +1009,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |zchunk|1.5.3|1.5.5||
 |zfs|2.4.1|2.4.5||
 |zip|3.0|9.10.0||
-|zsh|5.9.1|5.9.2||
+|zsh|5.9.1|5.9.3||
 |zstd|1.5.7|1.5.7.3||
 |zxing-cpp|3.2.0|3.2.2||
 |zziplib|0.13.80|3.0||
