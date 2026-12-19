@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797688335?label=Updated)
+![Relative date](https://img.shields.io/date/1797703574?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -115,7 +115,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |expect|5.45.4|30.5.2||
 |f2fs-tools|1.16.0|1.17.0||
 |fast_float|8.2.5|9.0.1||
-|fastfetch|2.72.0|2.73.0||
+|fastfetch|2.72.0|2.73.1||
 |fdk-aac|2.0.3|3.0.0||
 |fdupes|2.4.0|2.5.2||
 |ffmpeg|9.0.2|9.1||
@@ -462,7 +462,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.3|Possible downgrade from the current version (7.3.8 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -581,7 +580,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-accelerate|1.13.0|1.16.0||
 |python-aiohappyeyeballs|2.6.1|2.7.1||
 |python-aiolimiter|1.2.1|1.3.0||
-|python-aioquic|1.7.2|1.9.3||
+|python-aioquic|1.7.2|1.10.0||
 |python-altair|6.1.0|6.4.0||
 |python-annotated-doc|0.0.4|0.0.7||
 |python-annotated-types|0.7.0|0.8.0||
@@ -717,7 +716,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pyelftools|0.32|0.33||
 |python-pygit2|1.18.2|1.21.0||
 |python-pygtrie|2.5.0|2.6.2||
-|python-pylsqpack|1.0.0|1.1.3||
+|python-pylsqpack|1.0.0|1.2.0||
 |python-pymilvus|2.6.16|2.6.19||
 |python-pymongo|4.19.0|4.20.3||
 |python-pymupdf|1.27.2|2.3||
@@ -769,7 +768,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-spacy|3.8.18|release-v3.8.21|Possible downgrade from the current version (3.8.18 -> release-v3.8.21)|
 |python-sqlparse|0.6.0|0.6.1||
 |python-srsly|2.5.6|3.0.1||
-|python-starlette|1.6.0|1.11.1||
+|python-starlette|1.6.0|1.11.2||
 |python-systemd|235|236||
 |python-tempita|0.6.0|0.6||
 |python-templated-dictionary|1.6|python-templated-dictionary-1.6-1|Possible downgrade from the current version (1.6 -> python-templated-dictionary-1.6-1)|
@@ -972,7 +971,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1547||
+|vim|9.2.1201|9.2.1550||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
