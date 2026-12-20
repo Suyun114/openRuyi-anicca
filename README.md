@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797785329?label=Updated)
+![Relative date](https://img.shields.io/date/1797798515?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -15,6 +15,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |acpica|20260930|20261217||
 |aide|0.19.3|0.19.6||
 |alsa-lib|1.2.15.3|1.2.16.1||
+|appstream|1.2.3|1.2.4||
 |arrow|24.0.0|60.2.0||
 |asmjit|0<br>+git20260104.|0.2.2|Compound version number '0+git20260104.'<br>Version number indicates a snapshot (+git) is used|
 |asn1c|0.9.28|0.9.29||
@@ -348,7 +349,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kpmcore|26.08.1|26.12.0||
 |krb5|1.22.3|1.22.5-final||
 |kyua|0.14.1|0.16.0||
-|labwc-tweaks|0.1.0|0.2.0||
+|labwc-tweaks|0.1.0|0.3.0||
 |lame|4.0|4.1||
 |lcms2|2.17|6.3.0||
 |ldns|1.9.0|1.9.2||
@@ -463,7 +464,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.3|Possible downgrade from the current version (7.3.8 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -917,7 +917,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |shared-mime-info|2.4|2.5.1||
 |shim|16.1<br>+git20260715.0a88e2a|16.1|Compound version number '16.1+git20260715.0a88e2a'<br>Version number indicates a snapshot (+git) is used|
 |signon-plugin-oauth2|0.25<br>+git20210102.|0.25|Compound version number '0.25+git20210102.'<br>Version number indicates a snapshot (+git) is used|
-|simdjson|5.0.8|5.4.1||
+|simdjson|5.0.8|5.5.0||
 |simdutf|9.3.3|9.6.0||
 |skalibs|2.14.5.1|2.16.0.0||
 |slang|2.3.3|2026.24.2||
