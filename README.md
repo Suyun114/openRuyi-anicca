@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797717299?label=Updated)
+![Relative date](https://img.shields.io/date/1797726481?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -441,7 +441,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libsoup|3.7.1|3.8.2||
 |libspiro|20240903|20261208||
 |libstoragemgmt|1.10.2|1.12.0||
-|libtatsu|1.0.5|1.1.1||
+|libtatsu|1.0.5|1.2.0||
 |libthai|0.1.29|0.1.30||
 |libtirpc|1.3.7|1.3.8||
 |libtool|2.5.4|2.6.2||
@@ -462,7 +462,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.3|Possible downgrade from the current version (7.3.8 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -529,7 +528,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nvme-cli|3.1|3.3||
 |oath-toolkit|2.6.14|2.6.15||
 |obs-build|20260623|20261204||
-|ollama|0.40.7|0.40.24||
+|ollama|0.40.7|0.40.25||
 |onnx|1.20.1|1.24.0||
 |open-vmdk|0.3.12|3.0.1||
 |openal-soft|1.25.1|1.25.2||
@@ -969,7 +968,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |uuid|1.6.2|1.29.3||
 |vala|0.56.18|0.56.19||
 |valgrind|3.27.0|3.28.1||
-|valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
 |vim|9.2.1201|9.2.1559||
