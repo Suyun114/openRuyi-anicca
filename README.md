@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797766731?label=Updated)
+![Relative date](https://img.shields.io/date/1797785329?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -519,9 +519,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nfs4-acl-tools|0.4.2|0.3.7|Possible downgrade from the current version (0.4.2 -> 0.3.7)|
 |nftables|1.1.6|1.1.7||
 |nghttp2|1.69.0|1.71.0||
-|nghttp3|1.12.0|1.19.0||
+|nghttp3|1.12.0|1.20.0||
 |nginx|1.31.9|1.30.9|Possible downgrade from the current version (1.31.9 -> 1.30.9)|
-|ngtcp2|1.25.0|1.26.0||
+|ngtcp2|1.25.0|1.27.0||
 |nmap|7.92|7.993||
 |nodejs|26.13.1|26.15.1||
 |nspr|4.39.0|4.41||
@@ -641,6 +641,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httplib2|0.32.0|0.32.1||
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
+|python-hyperframe|6.1.0|6.2.0||
 |python-hypothesis|6.152.4|6.177.1||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
@@ -973,7 +974,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1559||
+|vim|9.2.1201|9.2.1563||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
