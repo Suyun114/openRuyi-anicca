@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797746089?label=Updated)
+![Relative date](https://img.shields.io/date/1797766731?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -146,6 +146,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gflags|2.3.0|2.3.1||
 |gi-docgen|2025.5|2026.1||
 |giflib|5.2.2|6.1.3||
+|git|2.54.0|2.56.1||
 |glfw|3.4|3.5.1||
 |glib|2.90.2|2.90.3||
 |glib-networking|2.80.1|2.90.1||
@@ -211,6 +212,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-go-playground-validator-v10|10.30.5|10.30.6||
 |go-github-go-redis-redis|9.18.0|9.24.1||
 |go-github-go-sql-driver-mysql|1.10.1|1.11.0||
+|go-github-go-viper-mapstructure-v2|2.5.0|2.6.0||
 |go-github-gobwas-ws|1.4.0|1.6.1||
 |go-github-godbus-dbus|5.2.2|5.2.4||
 |go-github-golang-freetype|0<br>+git20260106.e2365df|release|Compound version number '0+git20260106.e2365df'<br>Version number indicates a snapshot (+git) is used<br>Versions not comparable: `0+git20260106.e2365df` and `release`|
@@ -461,6 +463,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.3|Possible downgrade from the current version (7.3.8 -> 7.3)|
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
+|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -521,6 +524,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ngtcp2|1.25.0|1.26.0||
 |nmap|7.92|7.993||
 |nodejs|26.13.1|26.15.1||
+|nspr|4.39.0|4.41||
 |nss|3.131.1|3.135||
 |ntfs-3g|2026.9.28|2026.12.17||
 |nvme-cli|3.1|3.3||
@@ -701,7 +705,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-puremagic|2.2.0|2.3.0||
 |python-pyarrow|23.0.1|26.0.1||
 |python-pyasn1|0.6.4|0.6.5||
-|python-pybase64|1.4.3|1.5.3||
+|python-pybase64|1.4.3|1.5.4||
 |python-pybind11-stubgen|2.5.5|3.0.0||
 |python-pycares|5.0.1|5.2.1||
 |python-pycdlib|1.16.0|1.23.0||
@@ -712,7 +716,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pydantic-core|2.50.5|2.41.5|Possible downgrade from the current version (2.50.5 -> 2.41.5)|
 |python-pydantic-settings|2.15.0|2.16.4||
 |python-pyelftools|0.32|0.33||
-|python-pygit2|1.18.2|1.21.0||
+|python-pygit2|1.18.2|1.21.1||
 |python-pygtrie|2.5.0|2.6.2||
 |python-pylsqpack|1.0.0|1.2.0||
 |python-pymilvus|2.6.16|2.6.19||
@@ -797,6 +801,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-websocket-client|1.9.0|1.10.0||
 |python-werkzeug|3.1.8|3.1.9||
 |python-wrapt|2.1.1|2.6.0.dev1||
+|python-xmltodict|1.0.4|1.1.1||
 |python-xxhash|3.6.0|4.1.0||
 |python-zipp|3.23.1|4.1.2||
 |python-zope-interface|8.3|8.7||
@@ -863,6 +868,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rpm|6.1.0|6.1.1-release||
 |rpmlint|2.8.0|2.10.0||
 |rrdtool|1.9.0|1.11.0||
+|rsync|3.5.1|3.5.2||
 |rsyslog|8.2510.0|8.2612.1||
 |ruby|4.0.4|4.0.10||
 |runc|1.4.3|1.6.1||
