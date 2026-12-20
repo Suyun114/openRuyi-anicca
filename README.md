@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797726481?label=Updated)
+![Relative date](https://img.shields.io/date/1797746089?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -146,7 +146,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gflags|2.3.0|2.3.1||
 |gi-docgen|2025.5|2026.1||
 |giflib|5.2.2|6.1.3||
-|git|2.54.0|2.56.1||
 |glfw|3.4|3.5.1||
 |glib|2.90.2|2.90.3||
 |glib-networking|2.80.1|2.90.1||
@@ -368,7 +367,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libbpf|1.7.0|1.8.0||
 |libburn|1.5.6|1.5.8||
 |libcap-ng|0.8.5|1.0||
-|libcbor|0.14.0|0.15.1||
+|libcbor|0.14.0|0.15.2||
 |libcdio|2.3.0|2.4.0||
 |libcdio-paranoia|10.2<br>+2.0.2|2.0.2|Compound version number '10.2+2.0.2'<br>Possible downgrade from the current version (10.2+2.0.2 -> 2.0.2)|
 |libcerror|20260703|20261202||
@@ -480,7 +479,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lz4|1.10.0|1.28.1||
 |magic_enum|0.9.8|0.10.0||
 |man-db|2.13.1|2.13.3||
-|man-pages|6.18|6.20||
+|man-pages|6.18|6.21||
 |mariadb|11.8.6|13.2.1||
 |mariadb-connector-c|3.4.8|3.4.12||
 |md4c|0.5.3|0.6.0||
@@ -522,7 +521,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ngtcp2|1.25.0|1.26.0||
 |nmap|7.92|7.993||
 |nodejs|26.13.1|26.15.1||
-|nspr|4.39.0|4.41||
 |nss|3.131.1|3.135||
 |ntfs-3g|2026.9.28|2026.12.17||
 |nvme-cli|3.1|3.3||
@@ -799,7 +797,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-websocket-client|1.9.0|1.10.0||
 |python-werkzeug|3.1.8|3.1.9||
 |python-wrapt|2.1.1|2.6.0.dev1||
-|python-xmltodict|1.0.4|1.1.1||
 |python-xxhash|3.6.0|4.1.0||
 |python-zipp|3.23.1|4.1.2||
 |python-zope-interface|8.3|8.7||
@@ -866,7 +863,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rpm|6.1.0|6.1.1-release||
 |rpmlint|2.8.0|2.10.0||
 |rrdtool|1.9.0|1.11.0||
-|rsync|3.5.1|3.5.2||
 |rsyslog|8.2510.0|8.2612.1||
 |ruby|4.0.4|4.0.10||
 |runc|1.4.3|1.6.1||
@@ -878,7 +874,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rust-hashbrown-0.14|0.14.5|0.17.2||
 |rust-hashbrown-0.15|0.15.5|0.17.2||
 |rust-hashbrown-0.16|0.16.1|0.17.2||
-|rust-libc-0.2|0.2.191|ctest-v0.5.2|Possible downgrade from the current version (0.2.191 -> ctest-v0.5.2)|
+|rust-libc-0.2|0.2.191|0.2.192||
 |rust-lock-api-0.4|0.4.14|parking_lot-v0.13.0||
 |rust-parking-lot-0.12|0.12.5|parking_lot-v0.13.0||
 |rust-parking-lot-core-0.9|0.9.12|parking_lot-v0.13.0||
@@ -968,6 +964,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |uuid|1.6.2|1.29.3||
 |vala|0.56.18|0.56.19||
 |valgrind|3.27.0|3.28.1||
+|valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
 |vim|9.2.1201|9.2.1559||
