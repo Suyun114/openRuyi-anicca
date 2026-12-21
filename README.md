@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797871064?label=Updated)
+![Relative date](https://img.shields.io/date/1797895729?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -144,7 +144,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gflags|2.3.0|2.3.1||
 |gi-docgen|2025.5|2026.1||
 |giflib|5.2.2|6.1.3||
-|git|2.54.0|2.56.1||
+|git|2.54.0|2.98.0||
 |glfw|3.4|3.5.1||
 |glib|2.90.2|2.90.3||
 |glib-networking|2.80.1|2.90.1||
@@ -167,11 +167,11 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-apache-thrift|0.24.0|0.25.0||
 |go-github-apparentlymart-go-textseg|16.0.0|17.0.1||
 |go-github-asaskevich-govalidator|11.0.1|12.0.0||
-|go-github-aws-smithy-go|1.28.2|1.31.2||
+|go-github-aws-smithy-go|1.28.2|1.32.0||
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.2.0||
 |go-github-buger-jsonparser|1.2.0|1.7.0||
-|go-github-cenkalti-backoff|5.0.3|7.0.3||
+|go-github-cenkalti-backoff|5.0.3|7.1.0||
 |go-github-cespare-xxhash|1.1.0|2.3.0||
 |go-github-charmbracelet-bubbletea|1.3.10|2.4.1||
 |go-github-charmbracelet-lipgloss|1.1.0|1.1.1||
@@ -187,7 +187,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-coreos-go-oidc|3.17.0|3.22.0||
 |go-github-coreos-go-systemd|22.7.0|22.8.0||
 |go-github-davecgh-go-spew|1.1.2<br>+git20260721.d8f796a|1.1.1|Compound version number '1.1.2+git20260721.d8f796a'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (1.1.2+git20260721.d8f796a -> 1.1.1)|
-|go-github-dlclark-regexp2|1.12.0|2.15.0||
+|go-github-dlclark-regexp2|1.12.0|2.15.1||
 |go-github-docker-go-connections|0.8.1|0.8.2||
 |go-github-dougm-pretty|2011.12.22|go.weekly.2011-12-22||
 |go-github-emirpasic-gods|1.18.1|2.0.0-alpha||
@@ -522,7 +522,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ntfs-3g|2026.9.28|2026.12.17||
 |nvme-cli|3.1|3.3||
 |oath-toolkit|2.6.14|2.6.15||
-|obs-build|20260623|20261204||
+|obs-build|20260623|20261221||
 |ollama|0.40.7|0.40.25||
 |onnx|1.20.1|1.24.0||
 |open-vmdk|0.3.12|3.0.1||
@@ -595,8 +595,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-blis|1.3.4|release-v1.3.4|Possible downgrade from the current version (1.3.4 -> release-v1.3.4)|
 |python-blivet|3.13.1|blivet-3.14.2|Possible downgrade from the current version (3.13.1 -> blivet-3.14.2)|
 |python-blobfile|3.2.0|3.3.0||
-|python-boto3|1.43.115|1.45.5||
-|python-botocore|1.43.115|1.45.5||
+|python-boto3|1.43.115|1.45.6||
+|python-botocore|1.43.115|1.45.6||
 |python-cachetools|7.1.1|8.0.5||
 |python-chardet|7.4.3|7.7.0||
 |python-charset-normalizer|3.5.2|3.5.3||
@@ -634,7 +634,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httplib2|0.32.0|0.32.1||
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
-|python-hyperframe|6.1.0|6.2.0||
+|python-hyperframe|6.1.0|6.2.1||
 |python-hypothesis|6.152.4|6.177.1||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
@@ -749,7 +749,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-rpmautospec|0.8.3|0.8.5||
 |python-rpmautospec-core|0.1.5|0.3.0||
 |python-rtslib-fb|2.2.3|2.2.4||
-|python-s3transfer|0.19.2|0.19.4||
+|python-s3transfer|0.19.2|0.19.5||
 |python-safetensors|0.8.0|0.9.0-rc.1||
 |python-scikit-build-core|1.1.1|1.2.1||
 |python-semver|3.0.4|3.2.2||
@@ -964,7 +964,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1564||
+|vim|9.2.1201|9.2.1569||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
