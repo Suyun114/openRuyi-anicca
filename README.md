@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797895729?label=Updated)
+![Relative date](https://img.shields.io/date/1797917346?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -235,6 +235,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-lesismal-llib|1.2.4|1.2.5||
 |go-github-lesismal-nbio|1.7.0|1.7.3||
 |go-github-lithammer-shortuuid|4.2.0|5.0.0||
+|go-github-lucasb-eyer-go-colorful|1.4.1|1.5.0||
 |go-github-lyft-protoc-gen-star-v2|2.0.4|2.3.0||
 |go-github-mattn-go-colorable|0.1.15|0.1.16||
 |go-github-mattn-go-runewidth|0.0.30|0.0.33||
@@ -360,7 +361,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libXtst|1.2.5|1.2.6||
 |libXxf86vm|1.1.6|1.1.7||
 |libaec|1.1.6|1.1.8||
-|libarchive|3.8.9|3.8.11||
+|libarchive|3.8.9|3.8.12||
 |libblockdev|3.4.0|3.6.0||
 |libbluray|1.4.1|1.5.0||
 |libbpf|1.7.0|1.8.0||
@@ -417,7 +418,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libpciaccess|0.18|0.19.1||
 |libplacebo|7.360.1|7.387.0||
 |libplasma|6.8.2|6.8.4||
-|libplist|2.7.0|2.8.1||
+|libplist|2.7.0|2.9.0||
 |libpsl|0.21.5|0.23.3||
 |libpwquality|1.4.5|1.5.0||
 |libqmi|1.36.0|1.38.0||
@@ -457,7 +458,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.8|7.4||
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -481,7 +481,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |md4c|0.5.3|0.6.0||
 |memcached|1.6.28|3.4.0||
 |mergerfs|2.41.1|2.42.2||
-|mesa|26.3.1|26.3.2||
+|mesa|26.3.1|26.3.3||
 |meson|1.12.1|1.13.0||
 |mimalloc|3.3.2|3.7.2||
 |minio|2025.10.15T17.29.55Z|2025-10-15T17-29-55Z||
@@ -863,7 +863,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rrdtool|1.9.0|1.11.0||
 |rsyslog|8.2510.0|8.2612.1||
 |ruby|4.0.4|4.0.10||
-|runc|1.4.3|1.6.1||
 |rust|1.99.1|1.100.1||
 |rust-ahash-0.8|0.8.12|0.8.17||
 |rust-errno-0.3|0.3.14|0.3.15||
