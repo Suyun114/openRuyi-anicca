@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1797987732?label=Updated)
+![Relative date](https://img.shields.io/date/1798009446?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -58,7 +58,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cmake|4.4.5|4.5.2||
 |cmocka|2.0.2|2.0.5||
 |cockpit|364|375||
-|config|20250710<br>+git|5.6.1|Compound version number '20250710+git'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (20250710+git -> 5.6.1)|
+|config|20250710<br>+git|5.7.0|Compound version number '20250710+git'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (20250710+git -> 5.7.0)|
 |console-setup|1.244|1.250||
 |containers-common|0.67.0|1.0.1||
 |coreutils|9.11|9.12||
@@ -105,7 +105,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |exfatprogs|1.3.2|1.4.5||
 |expect|5.45.4|30.5.2||
 |f2fs-tools|1.16.0|1.17.0||
-|fast_float|8.2.5|9.0.1||
+|fast_float|8.2.5|9.0.2||
 |fastfetch|2.72.0|2.73.1||
 |fdk-aac|2.0.3|3.0.0||
 |fdupes|2.4.0|2.5.2||
@@ -468,9 +468,10 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |mergerfs|2.41.1|2.42.2||
 |mesa|26.3.2|26.3.3||
 |meson|1.12.1|1.13.1||
-|mimalloc|3.3.2|3.7.2||
+|mimalloc|3.3.2|3.7.3||
 |minio|2025.10.15T17.29.55Z|2025-10-15T17-29-55Z||
 |minizip-ng|4.1.0|4.2.2||
+|mkosi|25.3<br>+git20251224.|27.1|Compound version number '25.3+git20251224.'<br>Version number indicates a snapshot (+git) is used|
 |mksh|59|59c|Possible downgrade from the current version (59 -> 59c)|
 |mmtests|2.0~rc1<br>+git20260312.|2.0-rc5|Compound version number '2.0~rc1+git20260312.'<br>Version number indicates a snapshot (+git) is used|
 |mobile-broadband-provider-info|20240407|20261111||
@@ -690,7 +691,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pygit2|1.18.2|1.21.1||
 |python-pygtrie|2.5.0|2.6.2||
 |python-pylsqpack|1.0.0|1.2.1||
-|python-pymilvus|2.6.16|2.6.19||
+|python-pymilvus|2.6.16|3.0.7||
 |python-pymongo|4.19.0|4.20.3||
 |python-pymupdf|1.27.2|2.3||
 |python-pyopenssl|26.4.0|26.5.1||
@@ -927,7 +928,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |usbutils|018|020||
 |usermode|1.114|usermode-1.114|Possible downgrade from the current version (1.114 -> usermode-1.114)|
 |utf8cpp|4.0.8|5.0.1||
-|uuid|1.6.2|1.29.3||
+|uuid|1.6.2|1.30.0||
 |vala|0.56.18|0.56.19||
 |valgrind|3.27.0|3.28.1||
 |valkey|8.1.4|9.2.2||
