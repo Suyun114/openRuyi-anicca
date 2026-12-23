@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798009446?label=Updated)
+![Relative date](https://img.shields.io/date/1798039885?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -73,7 +73,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cunit|2.1.3|2.1-3||
 |cups|2.4.20|2.4.21||
 |curl|8.23.0|8.24.0||
-|curl-impersonate-chrome|0.7.0|2.4.2||
+|curl-impersonate-chrome|0.7.0|2.5.0||
 |date|3.0.4|3.7.1||
 |dav1d|1.5.3|1.5.5||
 |db|6.2.32|18.1.40||
@@ -116,7 +116,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fio|3.42|3.43||
 |firewalld|2.4.1|2.5.2||
 |flatbuffers|25.12.19|26.12.11||
-|flex|2.6.4|2.7.25||
+|flex|2.6.4|2.7.26||
 |fmt|12.1.0|12.2.1||
 |fonts-dejavu|2.37|ersion_2_37|Possible downgrade from the current version (2.37 -> ersion_2_37)|
 |fonts-noto|2026.01.01|noto-monthly-release-2026.12.01||
@@ -156,7 +156,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-andybalholm-brotli|1.2.5|1.3.0||
 |go-github-apache-arrow-go-arrow|0<br>+git20260107.bc21918|apache-arrow-28.0.0.dev|Compound version number '0+git20260107.bc21918'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (0+git20260107.bc21918 -> apache-arrow-28.0.0.dev)|
 |go-github-apache-arrow-go-v18|18.5.0|18.9.0||
-|go-github-apache-beam|2.76.0|2.79.0-RC2||
+|go-github-apache-beam|2.76.0|2.79.0||
 |go-github-apache-thrift|0.24.0|0.25.0||
 |go-github-apparentlymart-go-textseg|16.0.0|17.0.1||
 |go-github-asaskevich-govalidator|11.0.1|12.0.0||
@@ -276,7 +276,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-golang-x-text|0.42.0|0.45.0||
 |go-golang-x-tools|0.50.0|0.54.0||
 |go-gonum-v1-gonum|0.17.0|0.18.0||
-|go-google-grpc|1.84.0|1.86.0||
+|go-google-grpc|1.84.0|1.88.0-dev||
 |go-google-protobuf|1.36.12|1.37.0-rc.1||
 |go-gopkg-yaml.v2|2.4.4|3.0.1||
 |go-gopkg-yaml.v3|3.0.5|4.0.0||
@@ -446,6 +446,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.10|7.4||
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
+|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -623,6 +624,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-jedi|0.20.0|0.20.2||
 |python-jsonpatch|1.47|1.49||
 |python-jsonpath-ng|1.8.0|1.18.0||
+|python-jsonpointer|3.12|3.13||
 |python-kiwisolver|1.4.9|1.5.1||
 |python-langcodes|3.5.1|3.5.2||
 |python-langtable|0.0.70|0.0.72||
