@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798078481?label=Updated)
+![Relative date](https://img.shields.io/date/1798105862?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -139,7 +139,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |giflib|5.2.2|6.1.3||
 |git|2.54.0|2.98.0||
 |glfw|3.4|3.5.1||
-|glib|2.90.2|2.90.3||
 |glib-networking|2.80.1|2.90.1||
 |glibc|2.44<br>+git20261107.c5c6fc6f449d|2.44|Compound version number '2.44+git20261107.c5c6fc6f449d'<br>Version number indicates a snapshot (+git) is used|
 |glibmm|2.86.0|2.90.0||
@@ -164,7 +163,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.2.0||
 |go-github-buger-jsonparser|1.2.0|1.7.0||
-|go-github-cenkalti-backoff|5.0.3|7.1.0||
+|go-github-cenkalti-backoff|5.0.3|7.1.1||
 |go-github-cespare-xxhash|1.1.0|2.3.0||
 |go-github-charmbracelet-bubbletea|1.3.10|2.4.1||
 |go-github-charmbracelet-lipgloss|1.1.0|1.1.1||
@@ -302,6 +301,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |haproxy|3.5.0|3.5.2||
 |harfbuzz|15.1.0|15.2.0||
 |haveged|1.9.20|1.9.27||
+|hdf5|2.3.0|2.3.1||
 |hipblas|7.14.1|20250912-17||
 |hipblas-common|7.14.1|7.2.4|Possible downgrade from the current version (7.14.1 -> 7.2.4)|
 |hipify|7.14.1|20250912-42||
@@ -478,7 +478,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |mobile-broadband-provider-info|20240407|20261111||
 |mock-core-configs|43.2|mock-core-configs-45.2-1|Possible downgrade from the current version (43.2 -> mock-core-configs-45.2-1)|
 |mokutil|0.7.2|0.7.3||
-|mold|2.42.0|3.0.0||
+|mold|2.42.0|3.1.0||
 |mpv|0.41.0|0.42.0||
 |msgpack|3.1.0|5.4.1||
 |mstflint|4.34.0.2|4.38.1-1||
@@ -534,7 +534,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |parallel|20250822|20261122||
 |parallel-hashmap|2.0.0|2.1.0||
 |parted|3.7|3.8||
-|passt|0<br>+git20261209.a39d958|2026_12_04.a39d958|Compound version number '0+git20261209.a39d958'<br>Version number indicates a snapshot (+git) is used|
+|passt|0<br>+git20261209.a39d958|2026_12_23.4f22a85|Compound version number '0+git20261209.a39d958'<br>Version number indicates a snapshot (+git) is used|
 |patch|2.8.1|3.1.2||
 |patchelf|0.18.0|0.19.3||
 |pcre2|10.49|10.50||
@@ -614,7 +614,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.177.3||
+|python-hypothesis|6.152.4|6.177.4||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -657,6 +657,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-orjson|3.11.7|3.13.0||
 |python-paramiko|5.0.0|5.1.0||
 |python-parso|0.8.7|0.8.8||
+|python-pathspec|1.1.1|1.2.0rc1||
 |python-peft|0.19.1|0.22.0||
 |python-phonemizer|3.3.0|3.6.0||
 |python-pid|3.0.4|3.0.5||
