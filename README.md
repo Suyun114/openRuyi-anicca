@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798149466?label=Updated)
+![Relative date](https://img.shields.io/date/1798164609?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -64,6 +64,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |cpp-httplib|0.70.0|0.72.0||
 |cpuinfo|0<br>+git20260202.|9.0.0|Compound version number '0+git20260202.'<br>Version number indicates a snapshot (+git) is used|
 |cracklib|2.10.3|2.10.4-gpg||
+|crash|9.0.1|9.0.3||
 |cronie|1.7.2|1.8.0||
 |crontabs|1.11|crontabs-20190603||
 |crun|1.28|1.32||
@@ -445,7 +446,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.10|7.4||
 |linux-firmware|20261019|20261124||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -506,7 +506,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |ntfs-3g|2026.9.28|2026.12.17||
 |nvme-cli|3.1|3.3||
 |obs-build|20260623|20261221||
-|ollama|0.40.7|0.40.25||
+|ollama|0.40.7|0.40.26||
 |onnx|1.20.1|1.24.0||
 |open-vmdk|0.3.12|3.0.1||
 |openal-soft|1.25.1|1.25.2||
@@ -521,6 +521,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |openvswitch|3.5.1|4.0.1||
 |openzl|0.1.0|0.3.0||
 |opus|1.5.2|1.6.1||
+|os-prober|1.83|1.85||
 |osc|1.21.0|1.28.0||
 |osinfo-db|20250606|20260812||
 |otf2bdf|3.1|3.1_p1|Possible downgrade from the current version (3.1 -> 3.1_p1)|
@@ -906,7 +907,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |systemtap|5.5|5.6||
 |taglib|2.1.1|2.3.2||
 |talloc|2.5.0|2.6.0||
-|tar|1.35|8.2.0||
+|tar|1.35|8.2.1||
 |tbb|2023.2.0|2023.3.0||
 |tcl|8.6.16|9.1.0||
 |tcsh|6.24.15|6.24.16||
@@ -935,7 +936,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1588||
+|vim|9.2.1201|9.2.1590||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
