@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798164609?label=Updated)
+![Relative date](https://img.shields.io/date/1798192474?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -23,7 +23,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |atf|0.23|0.27.1||
 |atkmm|2.28.5|2.36.4||
 |audit|4.2.1|4.2.2||
-|authselect|1.6.1|1.8.0||
 |autoconf|2.72|2.73||
 |autoconf-archive|2024.10.16|2026.11.11||
 |autofs|5.1.9|5.2.1||
@@ -334,7 +333,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kbd|2.9.0|2.10.0||
 |kea|3.2.1|3.3.4||
 |keybinder|0.3.2|0.3.1|Possible downgrade from the current version (0.3.2 -> 0.3.1)|
-|kiwi|10.2.42|11.1.31||
+|kiwi|11.0.2|11.1.31||
 |kmod|34.2|34.4||
 |kpmcore|26.08.1|26.12.0||
 |krb5|1.22.3|1.22.5-final||
@@ -378,7 +377,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libfaketime|0.9.12|0.9.14||
 |libfcache|20260520|20261128||
 |libffcall|2.5|2.6||
-|libffi|3.8.0|3.8.3||
 |libfontenc|1.1.8|1.1.10||
 |libgcrypt|1.12.4|1.12.5||
 |libgit2|1.9.7|2.0.0||
@@ -409,7 +407,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libplacebo|7.360.1|7.387.0||
 |libplasma|6.8.2|6.8.4||
 |libplist|2.7.0|2.9.0||
-|libpsl|0.21.5|0.23.3||
 |libpwquality|1.4.5|1.5.0||
 |libqmi|1.36.0|1.38.0||
 |libqrtr-glib|1.2.2|1.4.0||
@@ -444,7 +441,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libxslt|1.1.43|1.1.45||
 |libyang|6.4.13|6.5.2||
 |linux|7.3.10|7.4||
-|linux-firmware|20261019|20261124||
+|linux-firmware|20261019|20261224||
 |llhttp|9.4.1|9.5.0||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
@@ -527,7 +524,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |otf2bdf|3.1|3.1_p1|Possible downgrade from the current version (3.1 -> 3.1_p1)|
 |ovmf|202602|edk2-stable202611|Versions not comparable: `202602` and `edk2-stable202611`|
 |p11-kit|0.26.5|0.26.6||
-|pam|1.7.1|3.0.1||
+|pam|1.7.4|3.0.1||
 |pango|1.58.2|4.4.0||
 |pangomm|2.46.5|2.58.0||
 |parallel|20250822|20261122||
@@ -560,7 +557,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-annotated-types|0.7.0|0.8.0||
 |python-anyio|4.15.1|4.16.0||
 |python-apscheduler|3.11.2|3.11.4||
-|python-archinfo|10.0.0|10.0.9||
+|python-archinfo|10.0.0|10.0.10||
 |python-argcomplete|3.6.3|3.9.3||
 |python-arpy|2.3.0|2.4.0||
 |python-asgiref|3.11.1|3.14.0||
@@ -587,7 +584,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-cryptography|50.0.2|51.0.1||
 |python-csvw|4.0.0|4.2.0||
 |python-cymem|2.0.16|release-v2.0.16|Possible downgrade from the current version (2.0.16 -> release-v2.0.16)|
-|python-dashscope|1.25.11|2.1.7||
+|python-dashscope|1.25.11|2.1.8||
 |python-datasets|5.0.1|5.2.0||
 |python-deprecated|1.3.1|3.0.1||
 |python-distlib|0.4.0|0.3.4|Possible downgrade from the current version (0.4.0 -> 0.3.4)|
@@ -613,7 +610,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.178.0||
+|python-hypothesis|6.152.4|6.179.0||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -715,7 +712,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-python-multipart|0.0.32|0.0.37||
 |python-python-pam|2.1.1|2.1.3||
 |python-python-slugify|9.1.0|9.2.1||
-|python-pyvex|10.0.5|10.0.9||
+|python-pyvex|10.0.5|10.0.10||
 |python-pyxbe|1.0.3|1.0.4||
 |python-rdflib|7.5.0|7.6.0||
 |python-redis|7.4.0|8.3.0b1||
@@ -936,7 +933,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1201|9.2.1590||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
