@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798192474?label=Updated)
+![Relative date](https://img.shields.io/date/1798218212?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -131,7 +131,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gcc|16|16.2.0||
 |gcr|4.4.0.1|4.4.1||
 |gdb|17.2|18.1||
-|genext2fs|1.6.3|1.7.5||
+|genext2fs|1.6.3|1.7.6||
 |gettext|1.0|2.1.0||
 |gflags|2.3.0|2.3.1||
 |gi-docgen|2025.5|2026.1||
@@ -162,7 +162,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.2.0||
 |go-github-buger-jsonparser|1.2.0|1.7.0||
-|go-github-cenkalti-backoff|5.0.3|7.1.1||
+|go-github-cenkalti-backoff|5.0.3|7.1.2||
 |go-github-cespare-xxhash|1.1.0|2.3.0||
 |go-github-charmbracelet-bubbletea|1.3.10|2.4.1||
 |go-github-charmbracelet-lipgloss|1.1.0|1.1.1||
@@ -397,10 +397,10 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libmd|1.1.0|1.3.0||
 |libmicrohttpd|1.0.2|1.0.11||
 |libmodulemd|2.15.2|2.15.4||
-|libnbd|1.23.13|1.25.9||
+|libnbd|1.23.13|1.25.10||
 |libnfs|6.0.2|8.1.0||
 |libnl|3.11.0|3.12.0||
-|libnvme|1.16.1|1.17||
+|libnvme|1.16.1|1.17.1||
 |libpaper|2.2.6|2.3.0||
 |libpcap|1.10.7|1.11.1||
 |libpciaccess|0.18|0.19.1||
@@ -463,7 +463,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |md4c|0.5.3|0.6.0||
 |memcached|1.6.47|3.4.0||
 |mergerfs|2.41.1|2.42.2||
-|mesa|26.3.2|26.3.3||
 |meson|1.12.1|1.13.1||
 |mimalloc|3.3.2|3.7.3||
 |minio|2025.10.15T17.29.55Z|2025-10-15T17-29-55Z||
@@ -591,12 +590,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-dnspython|2.9.1|2.9.2||
 |python-emoji|2.15.0|2.16.0||
 |python-en-core-web-sm|3.8.0|en_core_web_hftrf-3.8.1|Possible downgrade from the current version (3.8.0 -> en_core_web_hftrf-3.8.1)|
-|python-environs|15.0.1|15.3.0||
+|python-environs|15.0.1|15.3.1||
 |python-eval-type-backport|0.3.1|0.4.0||
 |python-exceptiongroup|1.3.1|1.3.2||
 |python-executing|2.2.1|2.3.0||
 |python-expandvars|1.1.2|1.25.1||
-|python-fastapi|0.136.1|0.168.4||
+|python-fastapi|0.136.1|0.168.5||
 |python-fastavro|1.12.1|1.14.0||
 |python-fastjsonschema|2.21.2|2.22.3||
 |python-filelock|3.29.0|4.7.0||
@@ -610,7 +609,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.179.0||
+|python-hypothesis|6.152.4|6.179.2||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -633,7 +632,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-marisa-trie|1.3.1|1.4.2||
 |python-markdown-it-py|4.2.0|4.4.0||
 |python-marshmallow|4.3.0|4.4.0||
-|python-maturin|1.16.0|1.17.0||
+|python-maturin|1.16.0|1.17.1||
 |python-meh|0.52|0.53||
 |python-mitogen|0.3.47|0.3.55||
 |python-ml-dtypes|0.6.0|0.7.0||
@@ -837,6 +836,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rpmlint|2.8.0|2.10.0||
 |rrdtool|1.9.0|1.11.0||
 |rsyslog|8.2510.0|8.2612.1||
+|ruby|4.0.10|4.1.0||
 |runc|1.4.3|1.6.1||
 |rust|1.99.1|1.101.0||
 |rust-ahash-0.8|0.8.12|0.8.17||
@@ -933,6 +933,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
+|vim|9.2.1590|9.2.1597||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
