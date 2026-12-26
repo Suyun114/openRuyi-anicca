@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798277210?label=Updated)
+![Relative date](https://img.shields.io/date/1798300970?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -124,7 +124,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fonts-sarasa-gothic|1.0.37|1.0.44||
 |foot|1.28.0|1.29.0||
 |freerdp|3.34.1|3.35.0||
-|freetype|2.14.3|2.15.0||
 |fribidi|1.0.16|1.0.18||
 |fuse3|3.18.3|fuse-3.18.3|Possible downgrade from the current version (3.18.3 -> fuse-3.18.3)|
 |gawk|5.4.0|5.4.2||
@@ -611,7 +610,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.182.0||
+|python-hypothesis|6.152.4|6.182.2||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -869,7 +868,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |rust-wit-bindgen-rust-macro-0.51|0.51.0|0.64.1||
 |rust-wit-component-0.244|0.244.0|1.264.0||
 |rust-wit-parser-0.244|0.244.0|1.264.0||
-|ruyi|0.46.0|0.56.0-beta.20261217||
+|ruyi|0.46.0|1.0.0||
 |safeint|3.0.28a|3.24||
 |samba|4.25.1|4.25.4||
 |scap-security-guide|0.1.80|0.1.83||
@@ -924,7 +923,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |unicode-ucd|17.0.0|19.0.0||
 |unifont|16.0.04|18.0.02||
 |universal-ctags|6.2.0|6.2.20260621.0||
-|unrar-free|0.3.3|0.8.0||
+|unrar-free|0.3.3|0.8.1||
 |upower|1.91.5|1.91.6||
 |usbutils|018|020||
 |usermode|1.114|usermode-1.114|Possible downgrade from the current version (1.114 -> usermode-1.114)|
