@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798253265?label=Updated)
+![Relative date](https://img.shields.io/date/1798277210?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -73,7 +73,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |curl|8.23.0|8.24.0||
 |curl-impersonate-chrome|0.7.0|2.5.0||
 |date|3.0.4|3.7.1||
-|dav1d|1.5.3|1.5.5||
+|dav1d|1.5.3|1.6.0||
 |db|6.2.32|18.1.40||
 |dbus|1.16.6|5.2.4||
 |dbus-glib|0.114|0.116||
@@ -189,7 +189,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-gabriel-vasile-mimetype|1.4.13|1.4.17||
 |go-github-gin-contrib-cors|1.7.9|1.7.12||
 |go-github-gin-contrib-sse|1.1.2|1.2.1||
-|go-github-gin-gonic-gin|1.8.1|1.12.0||
+|go-github-gin-gonic-gin|1.8.1|1.13.0||
 |go-github-go-jose-go-jose-v4|4.1.4|4.1.9||
 |go-github-go-ldap-ldap|3.4.13|3.4.15||
 |go-github-go-openapi-jsonpointer|1.0.2|1.0.4||
@@ -376,6 +376,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libevent|2.1.12|2.1.13||
 |libfaketime|0.9.12|0.9.14||
 |libfcache|20260520|20261128||
+|libfdata|20260521|20261226||
 |libffcall|2.5|2.6||
 |libfontenc|1.1.8|1.1.10||
 |libgcrypt|1.12.4|1.12.5||
@@ -443,6 +444,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.10|7.4||
 |linux-firmware|20261019|20261224||
 |llhttp|9.4.1|9.5.0||
+|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -609,7 +611,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.179.3||
+|python-hypothesis|6.152.4|6.182.0||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
