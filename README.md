@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798300970?label=Updated)
+![Relative date](https://img.shields.io/date/1798315398?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -24,7 +24,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |atkmm|2.28.5|2.36.4||
 |audit|4.2.1|4.2.2||
 |autoconf|2.72|2.73||
-|autoconf-archive|2024.10.16|2026.11.11||
+|autoconf-archive|2024.10.16|2026.12.26||
 |autofs|5.1.9|5.2.1||
 |automake|1.18.1|1.20||
 |avahi|0.9~rc5|0.8|Possible downgrade from the current version (0.9~rc5 -> 0.8)|
@@ -124,6 +124,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fonts-sarasa-gothic|1.0.37|1.0.44||
 |foot|1.28.0|1.29.0||
 |freerdp|3.34.1|3.35.0||
+|freetype|2.14.3|2.15.0||
 |fribidi|1.0.16|1.0.18||
 |fuse3|3.18.3|fuse-3.18.3|Possible downgrade from the current version (3.18.3 -> fuse-3.18.3)|
 |gawk|5.4.0|5.4.2||
@@ -147,6 +148,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gnutls|3.8.13|3.8.14||
 |go|1.27.4|1.27.5||
 |go-cel-expr|0.25.3|0.27.0||
+|go-dario-mergo|1.0.2|1.1.0||
 |go-github-agnivade-levenshtein|1.2.1|1.2.2||
 |go-github-ajstarks-svgo|2012.01.27|go.weekly.2012-01-27||
 |go-github-alecthomas-kong|1.16.1|1.17.0||
@@ -177,7 +179,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-coreos-go-oidc|3.17.0|3.22.0||
 |go-github-coreos-go-systemd|22.7.0|22.8.0||
 |go-github-davecgh-go-spew|1.1.2<br>+git20260721.d8f796a|1.1.1|Compound version number '1.1.2+git20260721.d8f796a'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (1.1.2+git20260721.d8f796a -> 1.1.1)|
-|go-github-dlclark-regexp2|1.12.0|2.16.2||
+|go-github-dlclark-regexp2|1.12.0|2.17.0||
 |go-github-docker-go-connections|0.8.1|0.8.2||
 |go-github-dougm-pretty|2011.12.22|go.weekly.2011-12-22||
 |go-github-emirpasic-gods|1.18.1|2.0.0-alpha||
@@ -322,6 +324,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |iprutils|2.4.19|2.4.18.1|Possible downgrade from the current version (2.4.19 -> 2.4.18.1)|
 |iptstate|2.2.7|2.3.0||
 |isa-l|2.32.1|2.32.1-post.1|Possible downgrade from the current version (2.32.1 -> 2.32.1-post.1)|
+|isl|0.28|0.28.1||
 |iso-codes|4.18.0|4.20.1||
 |jansson|2.15.0|2.15.1||
 |jbigkit|2.1|2.2||
@@ -396,7 +399,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libmbim|1.32.0|1.34.0||
 |libmd|1.1.0|1.3.0||
 |libmicrohttpd|1.0.2|1.0.11||
-|libmodulemd|2.15.2|2.15.4||
 |libnbd|1.23.13|1.25.10||
 |libnfs|6.0.2|8.1.0||
 |libnl|3.11.0|3.12.0||
@@ -443,7 +445,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.10|7.4||
 |linux-firmware|20261019|20261224||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -681,8 +682,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pycares|5.0.1|5.2.1||
 |python-pycdlib|1.16.0|1.23.0||
 |python-pycparser|3.0|release_v3.12||
-|python-pycryptodome|3.23.0|4.8.0||
-|python-pycryptodomex|3.23.0|4.8.0||
+|python-pycryptodome|3.23.0|4.8.1||
+|python-pycryptodomex|3.23.0|4.8.1||
 |python-pycurl|7.45.7|7.49.1||
 |python-pydantic-core|2.50.5|2.41.5|Possible downgrade from the current version (2.50.5 -> 2.41.5)|
 |python-pydantic-settings|2.15.0|2.16.4||
@@ -716,7 +717,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pyxbe|1.0.3|1.0.4||
 |python-rdflib|7.5.0|7.6.0||
 |python-redis|7.4.0|8.3.0b1||
-|python-regex|2026.1.15|2026.12.25||
+|python-regex|2026.1.15|2026.12.26||
 |python-requests|2.33.1|2.34.2||
 |python-responses|0.26.0|0.26.3||
 |python-reuse|6.2.0|6.3.0||
@@ -734,7 +735,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-setuptools-rust|1.12.1|1.14.0||
 |python-simpleline|1.9.0|1.9.2||
 |python-sip|6.17.3|6.17.5||
-|python-smart-open|7.6.1|10.0.6||
+|python-smart-open|7.6.1|10.1.0||
 |python-soundfile|0.13.1|0.14.0||
 |python-spacy|3.8.18|release-v3.8.21|Possible downgrade from the current version (3.8.18 -> release-v3.8.21)|
 |python-sqlparse|0.6.0|0.6.1||
