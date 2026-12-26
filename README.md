@@ -1,10 +1,11 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798237777?label=Updated)
+![Relative date](https://img.shields.io/date/1798253265?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
+|NetworkManager|1.54.4|1.58.1||
 |PackageKit|1.4.0|1.4.1||
 |Xwayland|24.1.11|26.1.0||
 |aardvark-dns|1.17.1|2.1.0||
@@ -15,7 +16,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |aide|0.19.3|0.19.6||
 |alsa-lib|1.2.15.3|1.2.16.1||
 |appstream|1.2.3|1.2.4||
-|arrow|24.0.0|60.2.0||
+|arrow|24.0.0|60.3.0||
 |asmjit|0<br>+git20260104.|0.2.2|Compound version number '0+git20260104.'<br>Version number indicates a snapshot (+git) is used|
 |asn1c|0.9.28|0.9.29||
 |at-spi2-core|2.58.2|2.62.2||
@@ -256,7 +257,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-stretchr-objx|0.5.3|0.9.0||
 |go-github-tinylib-msgp|1.6.4|1.6.5||
 |go-github-ugorji-go-codec|1.2.14|codec/v1.3.2|Possible downgrade from the current version (1.2.14 -> codec/v1.3.2)|
-|go-github-xo-terminfo|0<br>+git20220910.abceb7e|1.3.1|Compound version number '0+git20220910.abceb7e'<br>Version number indicates a snapshot (+git) is used|
+|go-github-xo-terminfo|0<br>+git20220910.abceb7e|1.3.2|Compound version number '0+git20220910.abceb7e'<br>Version number indicates a snapshot (+git) is used|
 |go-github-xyproto-randomstring|1.2.0|1.2.1||
 |go-github-yuin-goldmark|1.8.6|2.2.1||
 |go-github-zeebo-xxh3|1.1.0|1.2.1||
@@ -355,6 +356,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libblockdev|3.4.0|3.6.0||
 |libbluray|1.4.1|1.5.0||
 |libbpf|1.7.0|1.8.0||
+|libburn|1.5.6|1.5.8||
 |libcap-ng|0.8.5|1.0||
 |libcbor|0.14.0|0.15.2||
 |libcdio|2.3.0|2.4.0||
@@ -607,7 +609,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.179.2||
+|python-hypothesis|6.152.4|6.179.3||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
