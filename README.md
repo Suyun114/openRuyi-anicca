@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798315398?label=Updated)
+![Relative date](https://img.shields.io/date/1798330950?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -399,6 +399,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libmbim|1.32.0|1.34.0||
 |libmd|1.1.0|1.3.0||
 |libmicrohttpd|1.0.2|1.0.11||
+|libmodulemd|2.15.2|2.15.4||
 |libnbd|1.23.13|1.25.10||
 |libnfs|6.0.2|8.1.0||
 |libnl|3.11.0|3.12.0||
@@ -445,6 +446,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.10|7.4||
 |linux-firmware|20261019|20261224||
 |llhttp|9.4.1|9.5.0||
+|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -566,7 +568,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-awscrt|0.32.0|0.38.3||
 |python-bcrypt|5.0.0|5.1.0||
 |python-beniget|0.5.0|0.5.1||
-|python-bibtexparser|2.0.1|2.1.0||
+|python-bibtexparser|2.0.1|2.1.1||
 |python-bitarray|3.8.0|3.13.0||
 |python-bitstring|4.3.1|5.0.0||
 |python-blis|1.3.4|release-v1.3.4|Possible downgrade from the current version (1.3.4 -> release-v1.3.4)|
@@ -712,12 +714,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-python-dateutil|2.9.0.post0|4.0.0||
 |python-python-multipart|0.0.32|0.0.37||
 |python-python-pam|2.1.1|2.1.3||
-|python-python-slugify|9.1.0|9.2.1||
+|python-python-slugify|9.1.0|10.0.1||
 |python-pyvex|10.0.5|10.0.10||
 |python-pyxbe|1.0.3|1.0.4||
 |python-rdflib|7.5.0|7.6.0||
 |python-redis|7.4.0|8.3.0b1||
-|python-regex|2026.1.15|2026.12.26||
+|python-regex|2026.1.15|2026.12.28||
 |python-requests|2.33.1|2.34.2||
 |python-responses|0.26.0|0.26.3||
 |python-reuse|6.2.0|6.3.0||
@@ -883,7 +885,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |shared-mime-info|2.4|2.5.1||
 |shim|16.1<br>+git20260715.0a88e2a|16.1|Compound version number '16.1+git20260715.0a88e2a'<br>Version number indicates a snapshot (+git) is used|
 |signon-plugin-oauth2|0.25<br>+git20210102.|0.25|Compound version number '0.25+git20210102.'<br>Version number indicates a snapshot (+git) is used|
-|simdjson|5.3.0|5.5.0||
+|simdjson|5.3.0|5.6.0||
 |simdutf|9.3.3|9.6.0||
 |slang|2.3.3|2026.24.2||
 |snappy|1.2.2|1.3.1||
