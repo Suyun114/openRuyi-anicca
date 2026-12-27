@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798399625?label=Updated)
+![Relative date](https://img.shields.io/date/1798414207?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -105,6 +105,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |f2fs-tools|1.16.0|1.17.0||
 |fast_float|8.2.5|9.0.2||
 |fastfetch|2.72.0|2.73.1||
+|fcft|3.3.3|3.4.0||
 |fdk-aac|2.0.3|3.0.0||
 |fdupes|2.4.0|2.5.2||
 |ffmpeg|9.0.2|9.1||
@@ -447,13 +448,11 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.10|7.4||
 |linux-firmware|20261019|20261224||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
 |lshw|B.02.20|02.20||
 |lsscsi|0.32|0.33||
-|lua|5.4.8|5.5.1||
 |lua-lunitx|0.8.1|0.8.2||
 |luajit|2.1<br>+openresty20261117|2.1.ROLLING|Compound version number '2.1+openresty20261117'|
 |luksmeta|10|11||
@@ -506,6 +505,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nss|3.134|3.135||
 |ntfs-3g|2026.9.28|2026.12.17||
 |nvme-cli|3.1|3.3||
+|oath-toolkit|2.6.15|2.6.16||
 |obs-build|20260623|20261221||
 |ollama|0.40.7|0.40.26||
 |onnx|1.20.1|1.24.0||
@@ -558,7 +558,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-aioquic|1.7.2|1.10.0||
 |python-altair|6.1.0|6.4.0||
 |python-annotated-doc|0.0.4|0.0.7||
-|python-annotated-types|0.7.0|0.8.0||
+|python-annotated-types|0.7.0|0.9.0||
 |python-anyio|4.15.1|4.16.0||
 |python-apscheduler|3.11.2|3.11.4||
 |python-archinfo|10.0.0|10.0.10||
@@ -600,7 +600,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-exceptiongroup|1.3.1|1.3.2||
 |python-executing|2.2.1|2.3.0||
 |python-expandvars|1.1.2|1.25.1||
-|python-fastapi|0.136.1|0.169.0||
+|python-fastapi|0.136.1|0.169.1||
 |python-fastavro|1.12.1|1.14.0||
 |python-fastjsonschema|2.21.2|2.22.3||
 |python-filelock|3.29.0|4.7.0||
@@ -720,7 +720,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pyxbe|1.0.3|1.0.4||
 |python-rdflib|7.5.0|7.6.0||
 |python-redis|7.4.0|8.3.0b1||
-|python-regex|2026.1.15|2026.12.29||
+|python-regex|2026.1.15|2026.12.30||
 |python-requests|2.33.1|2.34.2||
 |python-responses|0.26.0|0.26.3||
 |python-reuse|6.2.0|6.3.0||
@@ -937,9 +937,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |vala|0.56.18|0.56.19||
 |valgrind|3.27.0|3.28.1||
 |valkey|8.1.4|9.2.2||
-|vapoursynth|73|82||
+|vapoursynth|73|83||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1590|9.2.1605||
+|vim|9.2.1590|9.2.1608||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
