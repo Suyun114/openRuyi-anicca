@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798380832?label=Updated)
+![Relative date](https://img.shields.io/date/1798399625?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -164,7 +164,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.2.0||
 |go-github-buger-jsonparser|1.2.0|1.8.0||
-|go-github-cenkalti-backoff|5.0.3|7.1.4||
+|go-github-cenkalti-backoff|5.0.3|7.1.5||
 |go-github-cespare-xxhash|1.1.0|2.3.0||
 |go-github-charmbracelet-bubbletea|1.3.10|2.4.1||
 |go-github-charmbracelet-lipgloss|1.1.0|1.1.1||
@@ -259,7 +259,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-stretchr-objx|0.5.3|0.9.0||
 |go-github-tinylib-msgp|1.6.4|1.6.5||
 |go-github-ugorji-go-codec|1.2.14|codec/v1.3.2|Possible downgrade from the current version (1.2.14 -> codec/v1.3.2)|
-|go-github-xo-terminfo|0<br>+git20220910.abceb7e|1.3.2|Compound version number '0+git20220910.abceb7e'<br>Version number indicates a snapshot (+git) is used|
+|go-github-xo-terminfo|0<br>+git20220910.abceb7e|1.4.0|Compound version number '0+git20220910.abceb7e'<br>Version number indicates a snapshot (+git) is used|
 |go-github-xyproto-randomstring|1.2.0|1.2.1||
 |go-github-yuin-goldmark|1.8.6|2.2.1||
 |go-github-zeebo-xxh3|1.1.0|1.2.1||
@@ -499,7 +499,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nghttp2|1.69.0|1.72.0||
 |nghttp3|1.12.0|1.20.0||
 |nginx|1.31.9|1.30.9|Possible downgrade from the current version (1.31.9 -> 1.30.9)|
-|ngtcp2|1.25.0|1.27.0||
+|ngtcp2|1.25.0|1.27.1||
 |nmap|7.92|7.993||
 |nodejs|26.13.1|26.15.1||
 |nspr|4.41.0|4.41||
@@ -720,7 +720,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pyxbe|1.0.3|1.0.4||
 |python-rdflib|7.5.0|7.6.0||
 |python-redis|7.4.0|8.3.0b1||
-|python-regex|2026.1.15|2026.12.28||
+|python-regex|2026.1.15|2026.12.29||
 |python-requests|2.33.1|2.34.2||
 |python-responses|0.26.0|0.26.3||
 |python-reuse|6.2.0|6.3.0||
@@ -939,7 +939,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1590|9.2.1604||
+|vim|9.2.1590|9.2.1605||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
