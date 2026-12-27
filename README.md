@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798330950?label=Updated)
+![Relative date](https://img.shields.io/date/1798354305?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -60,7 +60,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |console-setup|1.244|1.250||
 |containers-common|0.67.0|1.0.1||
 |coreutils|9.11|9.13||
-|cpp-httplib|0.70.0|0.72.0||
+|cpp-httplib|0.70.0|0.73.0||
 |cpuinfo|0<br>+git20260202.|9.0.0|Compound version number '0+git20260202.'<br>Version number indicates a snapshot (+git) is used|
 |cracklib|2.10.3|2.10.4-gpg||
 |crash|9.0.1|9.0.3||
@@ -162,8 +162,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-aws-smithy-go|1.28.2|1.32.1||
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.2.0||
-|go-github-buger-jsonparser|1.2.0|1.7.0||
-|go-github-cenkalti-backoff|5.0.3|7.1.3||
+|go-github-buger-jsonparser|1.2.0|1.8.0||
+|go-github-cenkalti-backoff|5.0.3|7.1.4||
 |go-github-cespare-xxhash|1.1.0|2.3.0||
 |go-github-charmbracelet-bubbletea|1.3.10|2.4.1||
 |go-github-charmbracelet-lipgloss|1.1.0|1.1.1||
@@ -179,7 +179,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-coreos-go-oidc|3.17.0|3.22.0||
 |go-github-coreos-go-systemd|22.7.0|22.8.0||
 |go-github-davecgh-go-spew|1.1.2<br>+git20260721.d8f796a|1.1.1|Compound version number '1.1.2+git20260721.d8f796a'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (1.1.2+git20260721.d8f796a -> 1.1.1)|
-|go-github-dlclark-regexp2|1.12.0|2.17.0||
+|go-github-dlclark-regexp2|1.12.0|2.18.0||
 |go-github-docker-go-connections|0.8.1|0.8.2||
 |go-github-dougm-pretty|2011.12.22|go.weekly.2011-12-22||
 |go-github-emirpasic-gods|1.18.1|2.0.0-alpha||
@@ -188,7 +188,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-etcd-io-bbolt|1.5.0|1.5.1||
 |go-github-etcd-io-raft|3.6.0|3.7.0||
 |go-github-gabriel-vasile-mimetype|1.4.13|1.4.17||
-|go-github-gin-contrib-cors|1.7.9|1.7.12||
+|go-github-gin-contrib-cors|1.7.9|1.7.13||
 |go-github-gin-contrib-sse|1.1.2|1.2.1||
 |go-github-gin-gonic-gin|1.8.1|1.13.0||
 |go-github-go-jose-go-jose-v4|4.1.4|4.1.9||
@@ -409,7 +409,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libpciaccess|0.18|0.19.1||
 |libplacebo|7.360.1|7.387.0||
 |libplasma|6.8.2|6.8.4||
-|libplist|2.7.0|2.9.0||
+|libplist|2.7.0|2.9.1||
 |libpwquality|1.4.5|1.5.0||
 |libqmi|1.36.0|1.38.0||
 |libqrtr-glib|1.2.2|1.4.0||
@@ -504,9 +504,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nspr|4.41.0|4.41||
 |nss|3.134|3.135||
 |ntfs-3g|2026.9.28|2026.12.17||
-|nvme-cli|3.1|3.3||
 |obs-build|20260623|20261221||
-|ollama|0.40.7|0.40.26||
 |onnx|1.20.1|1.24.0||
 |open-vmdk|0.3.12|3.0.1||
 |openal-soft|1.25.1|1.25.2||
@@ -583,7 +581,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-cloudpickle|3.1.2|3.1.3||
 |python-colorlog|6.10.1|6.12.0||
 |python-configparser|7.2.0|7.3.0||
-|python-coverage|7.13.4|7.18.0||
+|python-coverage|7.13.4|7.18.1||
 |python-cryptography|50.0.2|51.0.1||
 |python-csvw|4.0.0|4.2.0||
 |python-cymem|2.0.16|release-v2.0.16|Possible downgrade from the current version (2.0.16 -> release-v2.0.16)|
@@ -896,6 +894,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |spirv-llvm-translator|23.1.2|23.1.4||
 |spirv-tools|1.4.357.0|2026.5||
 |sqlite|3.54.1|3.55.0||
+|squashfuse|0.6.5|0.6.6||
 |srt|1.5.4|1.5.7||
 |sssd|2.13.2|2.13.3||
 |strace|6.19|7.4||
@@ -908,7 +907,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |systemtap|5.5|5.6||
 |taglib|2.1.1|2.3.2||
 |talloc|2.5.0|2.6.0||
-|tar|1.35|8.2.1||
+|tar|1.35|8.2.2||
 |tbb|2023.2.0|2023.3.0||
 |tcl|8.6.16|9.1.0||
 |tcsh|6.24.15|6.24.16||
