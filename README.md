@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798354305?label=Updated)
+![Relative date](https://img.shields.io/date/1798380832?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -116,6 +116,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |flatbuffers|25.12.19|26.12.11||
 |flex|2.6.4|2.7.26||
 |fmt|12.1.0|12.2.1||
+|fontconfig|2.18.4|2.19.0||
 |fonts-dejavu|2.37|ersion_2_37|Possible downgrade from the current version (2.37 -> ersion_2_37)|
 |fonts-noto|2026.01.01|noto-monthly-release-2026.12.01||
 |fonts-noto-color-emoji|2.051|2026-09-24-unicode18_0||
@@ -193,7 +194,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-gin-gonic-gin|1.8.1|1.13.0||
 |go-github-go-jose-go-jose-v4|4.1.4|4.1.9||
 |go-github-go-ldap-ldap|3.4.13|3.4.15||
-|go-github-go-openapi-jsonpointer|1.0.2|1.0.4||
+|go-github-go-openapi-jsonpointer|1.0.2|1.0.5||
 |go-github-go-openapi-jsonreference|1.0.3|1.0.4||
 |go-github-go-openapi-spec|0.22.6|1.0.4||
 |go-github-go-openapi-swag|0.26.1|yamlutils/v0.31.0||
@@ -456,7 +457,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lua-lunitx|0.8.1|0.8.2||
 |luajit|2.1<br>+openresty20261117|2.1.ROLLING|Compound version number '2.1+openresty20261117'|
 |luksmeta|10|11||
-|lutok|0.6.1|0.7.1||
+|lutok|0.6.1|0.7.2||
 |lynis|3.1.6|3.1.7||
 |lz4|1.11.1|1.28.1||
 |magic_enum|0.9.8|0.10.0||
@@ -504,7 +505,9 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |nspr|4.41.0|4.41||
 |nss|3.134|3.135||
 |ntfs-3g|2026.9.28|2026.12.17||
+|nvme-cli|3.1|3.3||
 |obs-build|20260623|20261221||
+|ollama|0.40.7|0.40.26||
 |onnx|1.20.1|1.24.0||
 |open-vmdk|0.3.12|3.0.1||
 |openal-soft|1.25.1|1.25.2||
@@ -597,7 +600,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-exceptiongroup|1.3.1|1.3.2||
 |python-executing|2.2.1|2.3.0||
 |python-expandvars|1.1.2|1.25.1||
-|python-fastapi|0.136.1|0.168.5||
+|python-fastapi|0.136.1|0.169.0||
 |python-fastavro|1.12.1|1.14.0||
 |python-fastjsonschema|2.21.2|2.22.3||
 |python-filelock|3.29.0|4.7.0||
@@ -611,7 +614,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.182.2||
+|python-hypothesis|6.152.4|6.182.3||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -936,7 +939,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|82||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1590|9.2.1600||
+|vim|9.2.1590|9.2.1604||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
