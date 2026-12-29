@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798555171?label=Updated)
+![Relative date](https://img.shields.io/date/1798580747?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -81,7 +81,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |dialog|1.3|1.3-20260721||
 |ding-libs|0.6.2|0.7.0||
 |distribution-gpg-keys|1.115|1.125-1||
-|dkms|3.2.2|3.5.2||
+|dkms|3.2.2|3.5.3||
 |dmidecode|3.6|3.7||
 |dnf5|5.4.9.0|5.4.10.0||
 |docbook-utils|0.6.15|0.6.14|Possible downgrade from the current version (0.6.15 -> 0.6.14)|
@@ -94,7 +94,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |efivar|39|40||
 |elfutils|0.196|0.197||
 |emacs|30.2|31.1||
-|enchant|2.8.21|2.8.22||
+|enchant|2.8.21|2.8.23||
 |expect|5.45.4|30.5.2||
 |f2fs-tools|1.16.0|1.17.0||
 |fast_float|8.2.5|9.0.2||
@@ -183,7 +183,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-gin-gonic-gin|1.8.1|1.13.0||
 |go-github-go-jose-go-jose-v4|4.1.4|4.1.9||
 |go-github-go-ldap-ldap|3.4.13|3.4.15||
-|go-github-go-openapi-jsonpointer|1.0.2|1.0.5||
+|go-github-go-openapi-jsonpointer|1.0.2|1.0.6||
 |go-github-go-openapi-jsonreference|1.0.3|1.0.5||
 |go-github-go-openapi-spec|0.22.6|1.0.5||
 |go-github-go-openapi-swag|0.26.1|yamlutils/v0.31.0||
@@ -248,7 +248,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-stretchr-objx|0.5.3|0.9.0||
 |go-github-tinylib-msgp|1.6.4|1.6.5||
 |go-github-ugorji-go-codec|1.2.14|codec/v1.3.2|Possible downgrade from the current version (1.2.14 -> codec/v1.3.2)|
-|go-github-xo-terminfo|0<br>+git20220910.abceb7e|1.4.0|Compound version number '0+git20220910.abceb7e'<br>Version number indicates a snapshot (+git) is used|
+|go-github-xo-terminfo|0<br>+git20220910.abceb7e|1.7.0|Compound version number '0+git20220910.abceb7e'<br>Version number indicates a snapshot (+git) is used|
 |go-github-xyproto-randomstring|1.2.0|1.2.1||
 |go-github-yuin-goldmark|1.8.6|2.2.1||
 |go-github-zeebo-xxh3|1.1.0|1.2.1||
@@ -313,7 +313,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |isl|0.28|0.28.1||
 |iso-codes|4.18.0|4.20.1||
 |jansson|2.15.0|2.15.1||
-|jasper|4.2.9|4.3.0||
+|jasper|4.2.9|4.3.1||
 |jbigkit|2.1|2.2||
 |jitterentropy|3.6.3|3.7.0||
 |jose|14|16||
@@ -326,10 +326,12 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |kpmcore|26.08.1|26.12.0||
 |krb5|1.22.3|1.22.5-final||
 |kyua|0.14.1|0.16.1||
+|labwc|0.20.3|0.20.4||
 |labwc-tweaks|0.1.0|0.3.0||
 |lame|4.0|4.1||
 |lcms2|2.17|6.3.0||
 |ldns|1.9.0|1.9.2||
+|ledmon|1.1.0|1.2.0||
 |less|702|710||
 |libX11|1.8.13|1.8.14||
 |libXfont2|2.0.7|2.0.10||
@@ -383,7 +385,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libnfs|6.0.2|8.1.0||
 |libnl|3.11.0|3.12.0||
 |libnvme|1.16.1|1.17.1||
-|libpaper|2.2.6|2.3.0||
+|libpaper|2.2.6|2.3.1||
 |libpcap|1.10.7|1.11.1||
 |libpciaccess|0.18|0.19.1||
 |libplasma|6.8.2|6.8.4||
@@ -408,6 +410,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libtool|2.5.4|2.6.2||
 |libunibreak|6.1|8.0||
 |libunistring|1.4.2|1.5||
+|libunwind|1.8.3|1.10.0||
+|liburing|2.15|2.16||
 |libusb|1.0.29|1.0.30||
 |libutempter|1.2.3|1.2.3-alt1|Possible downgrade from the current version (1.2.3 -> 1.2.3-alt1)|
 |libva|2.23.0|2.24.1||
@@ -429,7 +433,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |lshw|B.02.20|02.20||
 |lsscsi|0.32|0.33||
 |lua|5.4.8|5.5.1||
-|lua-lunitx|0.8.1|0.8.2||
+|lua-lunitx|0.8.1|0.8.3||
 |luajit|2.1<br>+openresty20261117|2.1.ROLLING|Compound version number '2.1+openresty20261117'|
 |luksmeta|10|11||
 |lutok|0.6.1|0.7.2||
@@ -545,7 +549,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-blis|1.3.4|release-v1.3.4|Possible downgrade from the current version (1.3.4 -> release-v1.3.4)|
 |python-blivet|3.13.1|blivet-3.14.2|Possible downgrade from the current version (3.13.1 -> blivet-3.14.2)|
 |python-blobfile|3.2.0|3.3.0||
-|python-boto3|1.43.115|1.45.9||
+|python-boto3|1.43.115|1.45.10||
 |python-botocore|1.43.115|1.45.9||
 |python-cachetools|7.1.1|8.0.5||
 |python-chardet|7.4.3|7.8.0||
@@ -568,7 +572,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-eval-type-backport|0.3.1|0.4.0||
 |python-executing|2.2.1|2.3.0||
 |python-expandvars|1.1.2|1.25.1||
-|python-fastapi|0.136.1|0.170.2||
+|python-fastapi|0.136.1|0.170.3||
 |python-fastavro|1.12.1|1.15.0||
 |python-fastjsonschema|2.21.2|2.22.3||
 |python-filelock|3.29.0|4.7.0||
@@ -677,7 +681,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-pyvex|10.0.5|10.0.10||
 |python-rdflib|7.5.0|7.6.0||
 |python-redis|7.4.0|8.3.0b1||
-|python-regex|2026.1.15|2026.12.31||
+|python-regex|2026.1.15|2026.12.32||
 |python-requests|2.33.1|2.34.2||
 |python-responses|0.26.0|0.26.3||
 |python-reuse|6.2.0|6.3.0||
@@ -893,7 +897,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |valkey|8.1.4|9.2.2||
 |vapoursynth|73|83||
 |vid.stab|1.1.1|1.1.2||
-|vim|9.2.1611|9.2.1621||
+|vim|9.2.1611|9.2.1629||
 |vlc|3.0.23|3.0.24||
 |vte|0.82.3|3.4.3||
 |vulkan-headers|1.4.357.0|1.4.372||
