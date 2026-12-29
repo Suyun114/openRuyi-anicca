@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798501240?label=Updated)
+![Relative date](https://img.shields.io/date/1798523567?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -163,11 +163,11 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-buger-jsonparser|1.2.0|1.8.0||
 |go-github-cenkalti-backoff|5.0.3|7.1.5||
 |go-github-cespare-xxhash|1.1.0|2.3.0||
-|go-github-charmbracelet-bubbletea|1.3.10|2.4.1||
-|go-github-charmbracelet-lipgloss|1.1.0|1.1.1||
+|go-github-charmbracelet-bubbletea|1.3.10|2.4.2||
+|go-github-charmbracelet-lipgloss|1.1.0|2.1.2||
 |go-github-charmbracelet-log|1.0.0|1.0.1||
 |go-github-charmbracelet-ssh|0<br>+git20250826.ebfa259|0.4.3|Compound version number '0+git20250826.ebfa259'<br>Version number indicates a snapshot (+git) is used|
-|go-github-charmbracelet-x|0<br>+git20261128.ee8f503|ansi/v0.12.2|Compound version number '0+git20261128.ee8f503'<br>Version number indicates a snapshot (+git) is used|
+|go-github-charmbracelet-x|0<br>+git20261128.ee8f503|ansi/v0.12.3|Compound version number '0+git20261128.ee8f503'<br>Version number indicates a snapshot (+git) is used|
 |go-github-cheggaaa-pb-v1|1.0.30|3.3.0||
 |go-github-chewxy-math32|1.11.2|1.12.0||
 |go-github-cloudykit-jet|6.3.2|6.3.3||
@@ -357,7 +357,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libblockdev|3.4.0|3.6.0||
 |libbluray|1.4.1|1.5.0||
 |libbpf|1.7.0|1.8.0||
-|libburn|1.5.6|1.5.8||
 |libcap-ng|0.8.5|1.0||
 |libcbor|0.14.0|0.15.2||
 |libcdio|2.3.0|2.4.0||
@@ -385,9 +384,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libgpg-error|1.61|1.62||
 |libical|4.0.7|4.0.9||
 |libiconv|1.19|1.19.1||
+|libimobiledevice-glue|1.3.3|1.4.0||
 |libinput|1.32.0|1.33.1||
-|libisoburn|1.5.6|1.5.8.pl02||
-|libisofs|1.5.6|1.5.8.pl02||
 |libjpeg-turbo|3.2.1|3.2.2||
 |libjwt|3.6.1|3.8.0||
 |libjxl|0.11.2|0.13.0||
@@ -445,6 +443,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.10|7.4||
 |linux-firmware|20261019|20261224||
 |llhttp|9.4.1|9.5.0||
+|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.6.1|2.0.0||
@@ -516,7 +515,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |openjdk-21|21.0.13.9|jdk-21.0.14+6||
 |openjdk-25|25.0.5.8|jdk-25.0.6+7||
 |openjdk-latest|27.0.1.1.4|jdk-25.0.6+7||
-|openssh|10.5p1|10.7p1||
+|openssh|10.5p1|10.7p2||
 |openvpn|2.7.9|2.7.10||
 |openvswitch|3.5.1|4.0.1||
 |openzl|0.1.0|0.3.0||
@@ -889,7 +888,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |stress-ng|0.20.01|0.22.03||
 |strongswan|6.1.0|6.2.0||
 |swig|4.4.1|4.5.1||
-|swtpm|0.10.1|0.10.2||
 |sysrepo|5.2.27|5.5.2||
 |systemd|262.2|0.11.1|Possible downgrade from the current version (262.2 -> 0.11.1)|
 |systemtap|5.5|5.6||
