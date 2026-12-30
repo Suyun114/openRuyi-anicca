@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798580747?label=Updated)
+![Relative date](https://img.shields.io/date/1798597577?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -87,7 +87,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |docbook-utils|0.6.15|0.6.14|Possible downgrade from the current version (0.6.15 -> 0.6.14)|
 |doctest|2.5.2|2.5.3||
 |dos2unix|7.5.7|7.5.8||
-|doxygen|1.13.2|1.18.0||
+|doxygen|1.13.2|1.19.0||
 |dropbear|2026.94|2026.95||
 |dtc|1.7.2|1.8.1||
 |ed|1.22.5|1.22.6||
@@ -518,6 +518,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |picocom|2024.07|2024-07||
 |pinentry|1.3.2|4.0.1||
 |pipewire|1.5.84|1.6.12||
+|pkgconf|3.0.11|3.0.12||
 |podman|5.8.2|6.2.1||
 |policycoreutils|3.11|3.12.2||
 |polkit|126|128||
@@ -533,7 +534,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-altair|6.1.0|6.4.0||
 |python-annotated-doc|0.0.4|0.0.7||
 |python-annotated-types|0.7.0|0.9.0||
-|python-anyio|4.15.1|4.16.0||
+|python-anyio|4.15.1|4.17.0||
 |python-apscheduler|3.11.2|3.11.4||
 |python-archinfo|10.0.0|10.0.10||
 |python-argcomplete|3.6.3|3.9.3||
@@ -550,7 +551,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-blivet|3.13.1|blivet-3.14.2|Possible downgrade from the current version (3.13.1 -> blivet-3.14.2)|
 |python-blobfile|3.2.0|3.3.0||
 |python-boto3|1.43.115|1.45.10||
-|python-botocore|1.43.115|1.45.9||
+|python-botocore|1.43.115|1.45.10||
 |python-cachetools|7.1.1|8.0.5||
 |python-chardet|7.4.3|7.8.0||
 |python-charset-normalizer|3.5.2|3.5.3||
@@ -572,7 +573,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-eval-type-backport|0.3.1|0.4.0||
 |python-executing|2.2.1|2.3.0||
 |python-expandvars|1.1.2|1.25.1||
-|python-fastapi|0.136.1|0.170.3||
+|python-fastapi|0.136.1|0.170.4||
 |python-fastavro|1.12.1|1.15.0||
 |python-fastjsonschema|2.21.2|2.22.3||
 |python-filelock|3.29.0|4.7.0||
@@ -586,7 +587,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.8.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.183.1||
+|python-hypothesis|6.152.4|6.183.3||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
