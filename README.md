@@ -1,10 +1,11 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798732812?label=Updated)
+![Relative date](https://img.shields.io/date/1798753571?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
+|NetworkManager|1.54.4|1.58.1||
 |PackageKit|1.4.0|1.4.1||
 |Xwayland|24.1.11|26.1.0||
 |aardvark-dns|1.17.1|2.1.0||
@@ -116,10 +117,8 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fonts-sarasa-gothic|1.0.37|1.0.44||
 |foot|1.28.0|1.29.0||
 |freerdp|3.34.1|3.35.1||
-|freetype|2.14.3|2.15.0||
 |fribidi|1.0.16|1.0.18||
 |fuse3|3.18.3|fuse-3.18.3|Possible downgrade from the current version (3.18.3 -> fuse-3.18.3)|
-|gcc|16|16.2.0||
 |gdb|17.2|18.1||
 |genext2fs|1.6.3|1.7.6||
 |gettext|1.0|2.1.0||
@@ -147,7 +146,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-apache-thrift|0.24.0|0.25.0||
 |go-github-apparentlymart-go-textseg|16.0.0|17.0.1||
 |go-github-asaskevich-govalidator|11.0.1|12.0.0||
-|go-github-aws-smithy-go|1.28.2|1.33.1||
+|go-github-aws-smithy-go|1.28.2|1.34.0||
 |go-github-aymanbagabas-go-udiff|0.4.1|0.4.2||
 |go-github-boombuler-barcode|1.1.0|1.2.0||
 |go-github-buger-jsonparser|1.2.0|1.8.0||
@@ -166,6 +165,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-containerd-typeurl|2.2.3|2.3.0||
 |go-github-coreos-go-oidc|3.17.0|3.22.0||
 |go-github-coreos-go-systemd|22.7.0|22.8.0||
+|go-github-creack-pty|1.1.24|1.1.25||
 |go-github-davecgh-go-spew|1.1.2<br>+git20260721.d8f796a|1.1.1|Compound version number '1.1.2+git20260721.d8f796a'<br>Version number indicates a snapshot (+git) is used<br>Possible downgrade from the current version (1.1.2+git20260721.d8f796a -> 1.1.1)|
 |go-github-dlclark-regexp2|1.12.0|2.19.0||
 |go-github-docker-go-connections|0.8.1|0.8.2||
@@ -184,7 +184,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-go-openapi-jsonpointer|1.0.2|1.0.6||
 |go-github-go-openapi-jsonreference|1.0.3|1.0.5||
 |go-github-go-openapi-spec|0.22.6|1.0.5||
-|go-github-go-openapi-swag|0.26.1|yamlutils/v0.31.0||
+|go-github-go-openapi-swag|0.26.1|yamlutils/v0.32.0||
 |go-github-go-openapi-testify|2.3.0|2.9.1||
 |go-github-go-playground-locales|0.14.1|0.14.2||
 |go-github-go-playground-validator-v10|10.30.5|10.30.6||
@@ -850,6 +850,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |spirv-cross|1.4.357.0|1.4.370.0||
 |spirv-headers|1.4.357.0|2026.08.0||
 |spirv-llvm-translator|23.1.2|23.1.4||
+|spirv-tools|1.4.357.0|2026.5||
 |sqlite|3.54.1|3.55.0||
 |squashfuse|0.6.5|0.6.6||
 |srt|1.5.4|1.5.7||
@@ -919,7 +920,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |xkeyboard-config|2.46|2.49||
 |xmlsec|1.3.13|1.3.18||
 |xorg-server|21.1.21|26.1.0||
-|xorgproto|2025.1|2026.1||
+|xorgproto|2025.1|2026.2||
 |xxhash|0.8.4|2.3.0||
 |xz|5.8.4|5.8.5||
 |yaml-cpp|0.8.0|0.9.0||
