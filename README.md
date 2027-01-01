@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798753571?label=Updated)
+![Relative date](https://img.shields.io/date/1798770418?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -110,15 +110,17 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |fmt|12.1.0|12.2.1||
 |fontconfig|2.18.4|2.19.0||
 |fonts-dejavu|2.37|ersion_2_37|Possible downgrade from the current version (2.37 -> ersion_2_37)|
-|fonts-noto|2026.01.01|noto-monthly-release-2026.12.01||
+|fonts-noto|2026.01.01|noto-monthly-release-2027.01.01||
 |fonts-noto-color-emoji|2.051|2026-09-24-unicode18_0||
 |fonts-noto-sans-cjk|2.004|Serif2.003|Possible downgrade from the current version (2.004 -> Serif2.003)|
 |fonts-noto-serif-cjk|2.003|Serif2.003||
 |fonts-sarasa-gothic|1.0.37|1.0.44||
 |foot|1.28.0|1.29.0||
 |freerdp|3.34.1|3.35.1||
+|freetype|2.14.3|2.15.0||
 |fribidi|1.0.16|1.0.18||
 |fuse3|3.18.3|fuse-3.18.3|Possible downgrade from the current version (3.18.3 -> fuse-3.18.3)|
+|gcc|16|16.2.0||
 |gdb|17.2|18.1||
 |genext2fs|1.6.3|1.7.6||
 |gettext|1.0|2.1.0||
@@ -239,7 +241,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-rivo-uniseg|0.4.7<br>+git20261110.3a37041|0.4.7|Compound version number '0.4.7+git20261110.3a37041'<br>Version number indicates a snapshot (+git) is used|
 |go-github-rogpeppe-go-internal|1.14.1|1.16.0||
 |go-github-russross-blackfriday|1.6.0|2.1.0||
-|go-github-shirou-gopsutil|3.21.11|4.26.11||
+|go-github-shirou-gopsutil|3.21.11|4.26.12||
 |go-github-spf13-afero|1.15.0|1.16.1||
 |go-github-spf13-cast|1.10.0|1.11.0||
 |go-github-spf13-pflag|1.0.10|1.1.0||
@@ -284,7 +286,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |gtk3|3.24.52|4.4.0||
 |guidelines-support-library|4.2.1|5.0.1||
 |guile|3.0.11|3.0.12||
-|gumbo-parser|0.13.2|0.14.1||
+|gumbo-parser|0.13.2|0.14.2||
 |haproxy|3.5.0|3.5.2||
 |harfbuzz|15.1.0|15.2.0||
 |hdf5|2.3.0|2.3.1||
@@ -579,7 +581,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-httpx|0.28.1|0.29.0||
 |python-huggingface-hub|1.32.0|2.9.0||
 |python-hyperframe|6.1.0|6.2.1||
-|python-hypothesis|6.152.4|6.184.2||
+|python-hypothesis|6.152.4|6.184.3||
 |python-idna|3.20|3.22||
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
@@ -864,7 +866,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |systemtap|5.5|5.6||
 |taglib|2.1.1|2.3.2||
 |talloc|2.5.0|2.6.0||
-|tar|1.35|8.2.3||
+|tar|1.35|8.2.4||
 |tbb|2023.2.0|2023.3.0||
 |tcl|8.6.16|9.1.0||
 |tcsh|6.24.15|6.24.16||
