@@ -1,7 +1,7 @@
 # Anicca
 This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 ## Result
-![Relative date](https://img.shields.io/date/1798770418?label=Updated)
+![Relative date](https://img.shields.io/date/1798800091?label=Updated)
 | Package | Repo Version | New Version | Warnings |
 |---------|--------------|-------------|----------|
 |Catch2|3.14.0|3.16.1||
@@ -187,7 +187,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |go-github-go-openapi-jsonreference|1.0.3|1.0.5||
 |go-github-go-openapi-spec|0.22.6|1.0.5||
 |go-github-go-openapi-swag|0.26.1|yamlutils/v0.32.0||
-|go-github-go-openapi-testify|2.3.0|2.9.1||
+|go-github-go-openapi-testify|2.3.0|2.9.2||
 |go-github-go-playground-locales|0.14.1|0.14.2||
 |go-github-go-playground-validator-v10|10.30.5|10.30.6||
 |go-github-go-redis-redis|9.18.0|9.24.1||
@@ -307,7 +307,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |iperf|3.22.2|2.2.2|Possible downgrade from the current version (3.22.2 -> 2.2.2)|
 |ipmitool|1.8.19|1_8_19||
 |iproute2|7.2.0|7.4.0||
-|iprutils|2.4.19|2.4.18.1|Possible downgrade from the current version (2.4.19 -> 2.4.18.1)|
 |iptstate|2.2.7|2.3.0||
 |isa-l|2.32.1|2.32.1-post.1|Possible downgrade from the current version (2.32.1 -> 2.32.1-post.1)|
 |iso-codes|4.18.0|4.20.1||
@@ -347,10 +346,14 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libbpf|1.7.0|1.8.0||
 |libcap-ng|0.8.5|1.0||
 |libcbor|0.14.0|0.15.2||
+|libcdata|20260703|20270101||
 |libcdio|2.3.0|2.4.0||
 |libcdio-paranoia|10.2<br>+2.0.2|2.0.2|Compound version number '10.2+2.0.2'<br>Possible downgrade from the current version (10.2+2.0.2 -> 2.0.2)|
+|libcerror|20261202|20270101||
 |libclc|21.1.7|23.1.8||
+|libcnotify|20260703|20270101||
 |libcomps|0.1.23|0.1.25||
+|libcthreads|20260703|20270101||
 |libdatrie|0.2.13|0.2.14||
 |libdisplay-info|0.2.0|0.4.0||
 |libdvdcss|1.5.0|1.6.0||
@@ -399,7 +402,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |libsigc++2|2.12.2|3.8.1||
 |libsolv|0.7.37|0.7.42||
 |libsoup|3.7.1|3.8.2||
-|libspiro|20240903|20261208||
+|libspiro|20240903|20261231||
 |libstoragemgmt|1.10.2|1.12.0||
 |libtatsu|1.0.5|1.2.0||
 |libthai|0.1.29|0.1.30||
@@ -422,7 +425,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |linux|7.3.10|7.4||
 |linux-firmware|20261019|20261224||
 |llhttp|9.4.1|9.5.0||
-|lm_sensors|3.6.0|3-6-2||
 |lmdb|0.9.36|1.0.4||
 |log4cplus|2.1.2|2.2.1||
 |log4cxx|1.8.0|2.0.0||
@@ -444,7 +446,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |mergerfs|2.41.1|2.42.2||
 |meson|1.12.1|1.13.1||
 |mimalloc|3.3.2|3.7.3||
-|minio|2025.10.15T17.29.55Z|2025-10-15T17-29-55Z||
 |minizip-ng|4.1.0|4.2.2||
 |mkosi|25.3<br>+git20251224.|27.1|Compound version number '25.3+git20251224.'<br>Version number indicates a snapshot (+git) is used|
 |mksh|59|59c|Possible downgrade from the current version (59 -> 59c)|
@@ -500,7 +501,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |otf2bdf|3.1|3.1_p1|Possible downgrade from the current version (3.1 -> 3.1_p1)|
 |ovmf|202602|edk2-stable202611|Versions not comparable: `202602` and `edk2-stable202611`|
 |p11-kit|0.26.5|0.26.6||
-|pam|1.7.4|3.0.1||
 |pango|1.58.2|4.4.0||
 |pangomm|2.46.5|2.58.0||
 |parallel|20250822|20261222||
@@ -586,7 +586,6 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-ijson|3.5.0|3.6.0||
 |python-importlib-metadata|9.0.0|10.2.0||
 |python-iniconfig|2.3.0|2.1.0|Possible downgrade from the current version (2.3.0 -> 2.1.0)|
-|python-invoke|3.0.3|3.0.4||
 |python-ipython-pygments-lexers|1.1.1|1.2.0||
 |python-iso639|0.1.4|2026.11.7||
 |python-jedi|0.20.0|0.20.2||
@@ -640,7 +639,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |python-prov|3.2.2|3.3.1||
 |python-puccinialin|0.1.11|0.1.15||
 |python-pure-eval|0.2.3|0.2.4||
-|python-puremagic|2.2.0|2.3.1||
+|python-puremagic|2.2.0|2.3.2||
 |python-pyarrow|23.0.1|27.0.0||
 |python-pyasn1|0.6.4|0.6.5||
 |python-pybase64|1.4.3|1.6.0||
@@ -851,7 +850,7 @@ This is a small utility to run `aosc-findupdate` regularly by GitHub Actions.
 |spdlog|1.15.3|1.17.0||
 |spirv-cross|1.4.357.0|1.4.370.0||
 |spirv-headers|1.4.357.0|2026.08.0||
-|spirv-llvm-translator|23.1.2|23.1.4||
+|spirv-llvm-translator|23.1.2|23.1.5||
 |spirv-tools|1.4.357.0|2026.5||
 |sqlite|3.54.1|3.55.0||
 |squashfuse|0.6.5|0.6.6||
